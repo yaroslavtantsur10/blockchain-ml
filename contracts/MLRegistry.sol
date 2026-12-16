@@ -7,6 +7,8 @@ import "@openzeppelin/contracts/utils/Pausable.sol";
 /// @title PhotoChain ML decision registry
 /// @notice Stores model versions and image analysis results.
 contract MLRegistry is AccessControl, Pausable {
+    bytes32 public constant PAUSER_ROLE = keccak256("PAUSER_ROLE");
+
     bytes32 public constant ORACLE_ROLE = keccak256("ORACLE_ROLE");
 
     struct Model {
@@ -87,6 +89,7 @@ contract MLRegistry is AccessControl, Pausable {
         }
 
         _grantRole(DEFAULT_ADMIN_ROLE, admin);
+        _grantRole(PAUSER_ROLE, admin);
         _grantRole(ORACLE_ROLE, initialOracle);
 
         oracle = initialOracle;
@@ -293,12 +296,12 @@ contract MLRegistry is AccessControl, Pausable {
     }
 
     /// @notice Suspends new models, requests and decisions.
-    function pause() external onlyRole(DEFAULT_ADMIN_ROLE) {
+    function pause() external onlyRole(PAUSER_ROLE) {
         _pause();
     }
 
     /// @notice Restores registry operations.
-    function unpause() external onlyRole(DEFAULT_ADMIN_ROLE) {
+    function unpause() external onlyRole(PAUSER_ROLE) {
         _unpause();
     }
 }

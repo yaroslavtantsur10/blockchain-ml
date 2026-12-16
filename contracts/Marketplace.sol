@@ -10,6 +10,8 @@ import "./ImageNFT.sol";
 /// @title PhotoChain marketplace
 /// @notice Manages NFT listings, sales and payment distribution.
 contract Marketplace is AccessControl, Pausable, ReentrancyGuard {
+    bytes32 public constant PAUSER_ROLE = keccak256("PAUSER_ROLE");
+
     uint16 public constant MAX_FEE_BPS = 1000;
     uint256 public constant BPS_DENOMINATOR = 10000;
 
@@ -105,6 +107,7 @@ contract Marketplace is AccessControl, Pausable, ReentrancyGuard {
         platformWallet = platform;
 
         _grantRole(DEFAULT_ADMIN_ROLE, admin);
+        _grantRole(PAUSER_ROLE, admin);
     }
 
     /// @notice Creates a listing and transfers NFT into escrow.
@@ -321,12 +324,12 @@ contract Marketplace is AccessControl, Pausable, ReentrancyGuard {
     }
 
     /// @notice Suspends new listings and purchases.
-    function pause() external onlyRole(DEFAULT_ADMIN_ROLE) {
+    function pause() external onlyRole(PAUSER_ROLE) {
         _pause();
     }
 
     /// @notice Restores listing and purchase operations.
-    function unpause() external onlyRole(DEFAULT_ADMIN_ROLE) {
+    function unpause() external onlyRole(PAUSER_ROLE) {
         _unpause();
     }
 }

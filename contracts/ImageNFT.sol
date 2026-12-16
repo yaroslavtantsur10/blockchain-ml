@@ -15,6 +15,8 @@ contract ImageNFT is
     Pausable,
     ReentrancyGuard
 {
+    bytes32 public constant PAUSER_ROLE = keccak256("PAUSER_ROLE");
+
     MLRegistry public immutable registry;
 
     uint256 public nextTokenId = 1;
@@ -52,6 +54,7 @@ contract ImageNFT is
         registry = MLRegistry(registryAddress);
 
         _grantRole(DEFAULT_ADMIN_ROLE, admin);
+        _grantRole(PAUSER_ROLE, admin);
     }
 
     /// @notice Mints an NFT using a registered ML decision.
@@ -129,12 +132,12 @@ contract ImageNFT is
     }
 
     /// @notice Suspends the creation of new image NFTs.
-    function pause() external onlyRole(DEFAULT_ADMIN_ROLE) {
+    function pause() external onlyRole(PAUSER_ROLE) {
         _pause();
     }
 
     /// @notice Restores NFT minting.
-    function unpause() external onlyRole(DEFAULT_ADMIN_ROLE) {
+    function unpause() external onlyRole(PAUSER_ROLE) {
         _unpause();
     }
 
