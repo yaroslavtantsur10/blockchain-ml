@@ -1,0 +1,255 @@
+{
+  "phase": "before",
+  "compiler": "0.8.28",
+  "optimizerRuns": 200,
+  "network": "local-hardhat",
+  "measurements": [
+    {
+      "contract": "MLRegistry",
+      "operation": "deploy",
+      "gasUsed": 1268266
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "deploy",
+      "gasUsed": 1754888
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "deploy",
+      "gasUsed": 1442412
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "registerModel",
+      "gasUsed": 102094
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "requestAnalysis_1",
+      "gasUsed": 77696
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "submitDecision_1",
+      "gasUsed": 175971
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "mint_1",
+      "gasUsed": 254851
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "approve_1",
+      "gasUsed": 48635
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "createListing_1",
+      "gasUsed": 183769
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "buy",
+      "gasUsed": 123040
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "withdraw_seller",
+      "gasUsed": 32459
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "withdraw_platform",
+      "gasUsed": 32459
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "requestAnalysis_2",
+      "gasUsed": 77684
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "submitDecision_2",
+      "gasUsed": 175959
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "mint_2",
+      "gasUsed": 254839
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "approve_2",
+      "gasUsed": 48635
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "createListing_2",
+      "gasUsed": 183769
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "cancelListing",
+      "gasUsed": 71436
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "requestAnalysis_3",
+      "gasUsed": 77696
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "submitDecision_3",
+      "gasUsed": 175971
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "mint_3",
+      "gasUsed": 237751
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "approve_3",
+      "gasUsed": 48635
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "createListing_3",
+      "gasUsed": 188569
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "expireListing",
+      "gasUsed": 54259
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "setFee",
+      "gasUsed": 30356
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "setOracle",
+      "gasUsed": 58320
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "grantRole",
+      "gasUsed": 51637
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "pause",
+      "gasUsed": 47042
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "unpause",
+      "gasUsed": 25078
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "revokeRole",
+      "gasUsed": 29606
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "grantRole_for_renounce",
+      "gasUsed": 51637
+    },
+    {
+      "contract": "MLRegistry",
+      "operation": "renounceRole",
+      "gasUsed": 25181
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "grantRole",
+      "gasUsed": 51490
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "pause",
+      "gasUsed": 47048
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "unpause",
+      "gasUsed": 25148
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "revokeRole",
+      "gasUsed": 29547
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "grantRole_for_renounce",
+      "gasUsed": 51490
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "renounceRole",
+      "gasUsed": 25034
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "grantRole",
+      "gasUsed": 51484
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "pause",
+      "gasUsed": 29920
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "unpause",
+      "gasUsed": 29922
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "revokeRole",
+      "gasUsed": 29520
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "grantRole_for_renounce",
+      "gasUsed": 51484
+    },
+    {
+      "contract": "Marketplace",
+      "operation": "renounceRole",
+      "gasUsed": 25050
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "setApprovalForAll",
+      "gasUsed": 46245
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "transferFrom",
+      "gasUsed": 42787
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "safeTransferFrom_3args",
+      "gasUsed": 45548
+    },
+    {
+      "contract": "ImageNFT",
+      "operation": "safeTransferFrom_4args",
+      "gasUsed": 46156
+    }
+  ],
+  "summary": {
+    "transactions": 48,
+    "deploymentGas": 4465566,
+    "modelRegistrationGas": 102094,
+    "saleGas": 928880,
+    "initialSaleGas": 5496540
+  }
+}
