@@ -1,0 +1,22 @@
+{
+  "filename": "10004.jpg",
+  "size_bytes": 22337,
+  "algorithm": "SHA-256",
+  "reference_hash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+  "original": {
+    "expected_hash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+    "actual_hash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+    "valid": true
+  },
+  "tampered": {
+    "expected_hash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+    "actual_hash": "0xbb776fe6ff1c07ab8be6b857beeb65ab7f670eab900093ef78133d7ce37348d6",
+    "valid": false
+  },
+  "restored": {
+    "expected_hash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+    "actual_hash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+    "valid": true
+  },
+  "all_checks_passed": true
+}
