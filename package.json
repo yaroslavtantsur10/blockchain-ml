@@ -1,0 +1,37 @@
+{
+  "name": "photochain",
+  "version": "1.0.0",
+  "description": "PhotoChain decentralized image marketplace",
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "coverage": "hardhat test --coverage",
+    "node": "hardhat node"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yaroslavtantsur10/blockchain-ml.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/yaroslavtantsur10/blockchain-ml/issues"
+  },
+  "homepage": "https://github.com/yaroslavtantsur10/blockchain-ml#readme",
+  "private": true,
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "4.0.0",
+    "hardhat": "3.25.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.6.1",
+    "dotenv": "18.0.10",
+    "ethers": "6.17.0"
+  }
+}
