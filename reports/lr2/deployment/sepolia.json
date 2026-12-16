@@ -1,0 +1,58 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "deployedAt": "2026-12-16T17:44:50.294Z",
+  "compiler": "0.8.28",
+  "optimizerRuns": 200,
+  "admin": "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4",
+  "oracle": "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4",
+  "platform": "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4",
+  "balanceBefore": "0.041925484786420809",
+  "contracts": {
+    "MLRegistry": {
+      "address": "0x31Aad3417e26CfD8ebD5E81149d7c7B4eE6cC822",
+      "constructorArgs": [
+        "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4",
+        "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4"
+      ],
+      "transactionHash": "0x39bcb71103a9e0eae31db35279c2a58a41f48bc67a78d5f9e3ff5f4cde1d8fe6",
+      "blockNumber": 12350931,
+      "gasUsed": "8450872",
+      "gasCostEth": "0.00001902768761468",
+      "explorer": "https://sepolia.etherscan.io/address/0x31Aad3417e26CfD8ebD5E81149d7c7B4eE6cC822",
+      "status": "deployed"
+    },
+    "ImageNFT": {
+      "address": "0x8B3D322FEb67dB339DbA5040316FA7f4498c143a",
+      "constructorArgs": [
+        "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4",
+        "0x31Aad3417e26CfD8ebD5E81149d7c7B4eE6cC822"
+      ],
+      "transactionHash": "0x56233cc36f64a1fedc8fe65a95fa934f27a45604161618f8503e5d7687892430",
+      "blockNumber": 12350933,
+      "gasUsed": "11922219",
+      "gasCostEth": "0.000259406871923349",
+      "explorer": "https://sepolia.etherscan.io/address/0x8B3D322FEb67dB339DbA5040316FA7f4498c143a",
+      "status": "deployed"
+    },
+    "Marketplace": {
+      "address": "0x7C2dCD2E96488A2282c974f70ac1c6Df32be4D74",
+      "constructorArgs": [
+        "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4",
+        "0x8B3D322FEb67dB339DbA5040316FA7f4498c143a",
+        "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4"
+      ],
+      "transactionHash": "0xfa9fcd8eb2f62cd53b75822d47e00cb8921ceb01d70c024b917310400610bc6e",
+      "blockNumber": 12350935,
+      "gasUsed": "9838191",
+      "gasCostEth": "0.000214778256070752",
+      "explorer": "https://sepolia.etherscan.io/address/0x7C2dCD2E96488A2282c974f70ac1c6Df32be4D74",
+      "status": "deployed"
+    }
+  },
+  "completed": true,
+  "balanceAfter": "0.041432271970812028",
+  "balanceDifferenceEth": "0.000493212815608781",
+  "totalGasUsed": "30211282",
+  "initialFeeBps": 500
+}
