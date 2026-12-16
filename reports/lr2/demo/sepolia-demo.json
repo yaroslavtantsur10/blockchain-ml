@@ -1,0 +1,147 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "startedAt": "2026-12-16T18:18:40.190Z",
+  "participants": {
+    "administrator": "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4",
+    "oracle": "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4",
+    "platform": "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4",
+    "author": "0xC10DdCBf1719C2E21307FE9D5058E12D1352a766",
+    "buyer": "0x7425f8CaAA689b66008f76d8Ce63247D0150b65c"
+  },
+  "contracts": {
+    "registry": "0x31Aad3417e26CfD8ebD5E81149d7c7B4eE6cC822",
+    "nft": "0x8B3D322FEb67dB339DbA5040316FA7f4498c143a",
+    "marketplace": "0x7C2dCD2E96488A2282c974f70ac1c6Df32be4D74"
+  },
+  "image": {
+    "filename": "10004.jpg",
+    "sizeBytes": 22337,
+    "sha256": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6"
+  },
+  "model": {
+    "version": "stub-1.0.0",
+    "sha256": "0x269a9f66bd1dd31ff491ad5f55cd1b4e4d9b0ab4e78f59d61cb70d6ce273570e",
+    "isStub": true,
+    "id": "1"
+  },
+  "prediction": {
+    "category": "forest",
+    "tags": [
+      "water",
+      "vegetation"
+    ],
+    "tagsMask": "194",
+    "quality": 85,
+    "confidence": 9200
+  },
+  "priceEth": "0.001",
+  "transactions": [
+    {
+      "operation": "registerModel",
+      "transactionHash": "0x24d4404e6a180d440ede0f2fe3c43ff9e840e2f39fe328dea75fee18da3dcb0b",
+      "explorer": "https://sepolia.etherscan.io/tx/0x24d4404e6a180d440ede0f2fe3c43ff9e840e2f39fe328dea75fee18da3dcb0b",
+      "status": "confirmed",
+      "blockNumber": 12351084,
+      "gasUsed": "367254",
+      "gasCostEth": "0.000000623354537106"
+    },
+    {
+      "operation": "requestAnalysis",
+      "transactionHash": "0x03ec3bb6136cf2e641bb86b4694898e4e1448eb877aee3539cde0f36ea1c683d",
+      "explorer": "https://sepolia.etherscan.io/tx/0x03ec3bb6136cf2e641bb86b4694898e4e1448eb877aee3539cde0f36ea1c683d",
+      "status": "confirmed",
+      "blockNumber": 12351086,
+      "gasUsed": "254736",
+      "gasCostEth": "0.000000469990976832"
+    },
+    {
+      "operation": "submitDecision",
+      "transactionHash": "0x1d21d869f9ee235ade91f6ee1ec880bcc4c58b1f7dd07ebe83f7628afb021c39",
+      "explorer": "https://sepolia.etherscan.io/tx/0x1d21d869f9ee235ade91f6ee1ec880bcc4c58b1f7dd07ebe83f7628afb021c39",
+      "status": "confirmed",
+      "blockNumber": 12351088,
+      "gasUsed": "595120",
+      "gasCostEth": "0.00000108615410712"
+    },
+    {
+      "operation": "mint",
+      "transactionHash": "0x3485ac15feeba2dfd10ad373c05c5016b506b598f8dec5cb1a2c488de54274fc",
+      "explorer": "https://sepolia.etherscan.io/tx/0x3485ac15feeba2dfd10ad373c05c5016b506b598f8dec5cb1a2c488de54274fc",
+      "status": "confirmed",
+      "blockNumber": 12351090,
+      "gasUsed": "1046117",
+      "gasCostEth": "0.000001841733961531"
+    },
+    {
+      "operation": "approve",
+      "transactionHash": "0xc9ca781638422cb76e565cd2830b79bf6d9d57e1b0a89d44e4847024cbd9870b",
+      "explorer": "https://sepolia.etherscan.io/tx/0xc9ca781638422cb76e565cd2830b79bf6d9d57e1b0a89d44e4847024cbd9870b",
+      "status": "confirmed",
+      "blockNumber": 12351092,
+      "gasUsed": "130655",
+      "gasCostEth": "0.000000260062636715"
+    },
+    {
+      "operation": "createListing",
+      "transactionHash": "0xa053c011e3cd390e3ee877800fee690c21f60e76c52a695f16f7d510f1363750",
+      "explorer": "https://sepolia.etherscan.io/tx/0xa053c011e3cd390e3ee877800fee690c21f60e76c52a695f16f7d510f1363750",
+      "status": "confirmed",
+      "blockNumber": 12351094,
+      "gasUsed": "611275",
+      "gasCostEth": "0.00000127483968605"
+    },
+    {
+      "operation": "buy",
+      "transactionHash": "0x34048448fcde215e16aed9bc294b8bc739c09c62165b4ff8f48a227eb9e88aa7",
+      "explorer": "https://sepolia.etherscan.io/tx/0x34048448fcde215e16aed9bc294b8bc739c09c62165b4ff8f48a227eb9e88aa7",
+      "status": "confirmed",
+      "blockNumber": 12351096,
+      "gasUsed": "400779",
+      "gasCostEth": "0.000000792955679544"
+    },
+    {
+      "operation": "withdrawAuthor",
+      "transactionHash": "0x7b94a61a69f5b7c0d7d96789cbc26c85f997361fa0b6ff7a10c8316181bce470",
+      "explorer": "https://sepolia.etherscan.io/tx/0x7b94a61a69f5b7c0d7d96789cbc26c85f997361fa0b6ff7a10c8316181bce470",
+      "status": "confirmed",
+      "blockNumber": 12351098,
+      "gasUsed": "40608",
+      "gasCostEth": "0.00000007639420608"
+    },
+    {
+      "operation": "withdrawPlatform",
+      "transactionHash": "0xac51edaa6c127127dcb15adcd48e1286b00938315e84254e14a1100d11376261",
+      "explorer": "https://sepolia.etherscan.io/tx/0xac51edaa6c127127dcb15adcd48e1286b00938315e84254e14a1100d11376261",
+      "status": "confirmed",
+      "blockNumber": 12351100,
+      "gasUsed": "43052",
+      "gasCostEth": "0.000000083865339052"
+    }
+  ],
+  "completed": true,
+  "requestId": "1",
+  "decisionId": "1",
+  "tokenId": "1",
+  "listingId": "1",
+  "expiresAt": 1797531672,
+  "tagSearch": {
+    "tag": "water",
+    "listingId": "1",
+    "matched": true
+  },
+  "distribution": {
+    "authorEth": "0.00095",
+    "platformEth": "0.00005",
+    "verified": true
+  },
+  "negativeScenario": {
+    "operation": "repeatPurchase",
+    "expectedError": "ListingNotActive",
+    "rejected": true,
+    "method": "eth_call"
+  },
+  "finalOwner": "0x7425f8CaAA689b66008f76d8Ce63247D0150b65c",
+  "onChainImageHash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+  "completedAt": "2026-12-16T18:23:01.052Z"
+}
