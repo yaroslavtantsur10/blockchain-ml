@@ -1,0 +1,21 @@
+{
+  "train_total": 14034,
+  "valid": 14034,
+  "invalid": 0,
+  "duplicate_copies": 15,
+  "classes": {
+    "mountain": 2512,
+    "glacier": 2404,
+    "street": 2382,
+    "sea": 2274,
+    "forest": 2271,
+    "buildings": 2191
+  },
+  "missing": {
+    "width": 0,
+    "height": 0,
+    "brightness": 0,
+    "contrast": 0,
+    "sharpness": 0
+  }
+}
