@@ -1,0 +1,27 @@
+{
+  "network": "local-hardhat",
+  "isStub": true,
+  "imageHash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+  "modelHash": "0x269a9f66bd1dd31ff491ad5f55cd1b4e4d9b0ab4e78f59d61cb70d6ce273570e",
+  "modelVersion": "stub-1.0.0",
+  "modelId": "1",
+  "requestId": "1",
+  "decisionId": "1",
+  "tokenId": "1",
+  "category": "forest",
+  "tags": [
+    "water",
+    "vegetation"
+  ],
+  "tagsMask": "194",
+  "quality": 85,
+  "confidence": 9200,
+  "onChainHash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+  "transactions": {
+    "model": "0x10b20b55a9f8cd0d2e1523191b09e020576805b48fbbffde2259f4d1c35530da",
+    "request": "0x411025b86e67304917d29a5779431e218b4e9b41e516a5813767f6f5ac8b4ba6",
+    "decision": "0x7eff0500764cf9bc20fd7abd7680fc032e95eddd743e58232ef854579f5af2ca",
+    "mint": "0x6499d3b706ce64c99cd52de5793e4147a834aee151c9585373988054ac35b284"
+  },
+  "allChecksPassed": true
+}
