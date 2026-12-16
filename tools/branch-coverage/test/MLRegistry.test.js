@@ -1,5 +1,5 @@
 const { expect } = require("chai");
-const { ethers, network } = require("hardhat");
+const { ethers } = require("hardhat");
 
 const networkHelpers = {
     time: {
@@ -7,21 +7,18 @@ const networkHelpers = {
             const block = await ethers.provider.getBlock("latest");
             return block.timestamp;
         },
-
         setNextBlockTimestamp: async (timestamp) => {
-            await network.provider.send(
+            await ethers.provider.send(
                 "evm_setNextBlockTimestamp",
                 [Number(timestamp)]
             );
         },
-
         increaseTo: async (timestamp) => {
-            await network.provider.send(
+            await ethers.provider.send(
                 "evm_setNextBlockTimestamp",
                 [Number(timestamp)]
             );
-
-            await network.provider.send("evm_mine");
+            await ethers.provider.send("evm_mine", []);
         }
     }
 };
