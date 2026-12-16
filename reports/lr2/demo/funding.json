@@ -1,0 +1,29 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "administrator": "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4",
+  "transfers": [
+    {
+      "account": "Author",
+      "address": "0xC10DdCBf1719C2E21307FE9D5058E12D1352a766",
+      "amountEth": "0.002",
+      "transactionHash": "0x9a4162574f70b4a3b62795f7b1acde085caa20f6c877f0e91e3306ac42d976df",
+      "explorer": "https://sepolia.etherscan.io/tx/0x9a4162574f70b4a3b62795f7b1acde085caa20f6c877f0e91e3306ac42d976df",
+      "status": "confirmed",
+      "gasUsed": "204600",
+      "balanceAfter": "0.002"
+    },
+    {
+      "account": "Buyer",
+      "address": "0x7425f8CaAA689b66008f76d8Ce63247D0150b65c",
+      "amountEth": "0.003",
+      "transactionHash": "0xebccbeef8d3a8e4245138af6d0b6e9e494b6ca2d757111665a381b77a6505d07",
+      "explorer": "https://sepolia.etherscan.io/tx/0xebccbeef8d3a8e4245138af6d0b6e9e494b6ca2d757111665a381b77a6505d07",
+      "status": "confirmed",
+      "gasUsed": "204600",
+      "balanceAfter": "0.003"
+    }
+  ],
+  "completed": true,
+  "adminBalanceAfter": "0.036431519074934228"
+}
