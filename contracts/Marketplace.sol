@@ -25,8 +25,8 @@ contract Marketplace is AccessControl, Pausable, ReentrancyGuard {
 
     struct Listing {
         uint256 tokenId;
-        address seller;
         uint256 price;
+        address seller;
         uint64 expiresAt;
         uint16 feeSnapshot;
         State state;
@@ -140,14 +140,14 @@ contract Marketplace is AccessControl, Pausable, ReentrancyGuard {
 
         listingId = nextListingId++;
 
-        listings[listingId] = Listing(
-            tokenId,
-            msg.sender,
-            price,
-            expiresAt,
-            feeBps,
-            State.Active
-        );
+        listings[listingId] = Listing({
+            tokenId: tokenId,
+            price: price,
+            seller: msg.sender,
+            expiresAt: expiresAt,
+            feeSnapshot: feeBps,
+            state: State.Active
+        });
 
         activeListingByToken[tokenId] = listingId;
 

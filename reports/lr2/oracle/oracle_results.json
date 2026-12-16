@@ -18,10 +18,10 @@
   "confidence": 9200,
   "onChainHash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
   "transactions": {
-    "model": "0x10b20b55a9f8cd0d2e1523191b09e020576805b48fbbffde2259f4d1c35530da",
-    "request": "0x411025b86e67304917d29a5779431e218b4e9b41e516a5813767f6f5ac8b4ba6",
-    "decision": "0x7eff0500764cf9bc20fd7abd7680fc032e95eddd743e58232ef854579f5af2ca",
-    "mint": "0x6499d3b706ce64c99cd52de5793e4147a834aee151c9585373988054ac35b284"
+    "model": "0xff6e04d1f8ff14f6f9cd4bc6aaa5ce6864ecdd7236659b9736c9886610a14080",
+    "request": "0x87778716dff6ff44f5b6ddba6dd2002a3e1edb82ccb65f45e066f10d1eb3816a",
+    "decision": "0xe924a64e5c37f55cbf88e95ad39c4503f68abd2e3d22a99df2f57fd6a2c7913d",
+    "mint": "0xac7a30592871965b11d8fb419f3b5ed2916427b3aec11a564a76439241a9dede"
   },
   "allChecksPassed": true
 }

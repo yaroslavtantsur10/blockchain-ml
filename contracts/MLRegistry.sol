@@ -24,11 +24,11 @@ contract MLRegistry is AccessControl, Pausable {
 
     struct Decision {
         address author;
+        uint8 quality;
+        uint16 confidence;
         bytes32 imageHash;
         uint256 modelId;
         uint256 tagsMask;
-        uint8 quality;
-        uint16 confidence;
     }
 
     uint256 public nextModelId = 1;
@@ -206,14 +206,14 @@ contract MLRegistry is AccessControl, Pausable {
 
         decisionId = nextDecisionId++;
 
-        decisions[decisionId] = Decision(
-            request.author,
-            imageHash,
-            modelId,
-            tagsMask,
-            quality,
-            confidence
-        );
+        decisions[decisionId] = Decision({
+            author: request.author,
+            quality: quality,
+            confidence: confidence,
+            imageHash: imageHash,
+            modelId: modelId,
+            tagsMask: tagsMask
+        });
 
         request.decisionId = decisionId;
 
