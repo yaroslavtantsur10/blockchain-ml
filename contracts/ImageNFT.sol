@@ -87,22 +87,18 @@ contract ImageNFT is
             revert InvalidURI();
         }
 
-        MLRegistry.Decision memory decision;
-
         try registry.getDecision(decisionId)
             returns (MLRegistry.Decision memory result)
         {
-            decision = result;
+            if (result.imageHash != imageHash) {
+                revert InvalidDecision();
+            }
+
+            if (result.author != msg.sender) {
+                revert UnauthorizedAuthor();
+            }
         } catch {
             revert InvalidDecision();
-        }
-
-        if (decision.imageHash != imageHash) {
-            revert InvalidDecision();
-        }
-
-        if (decision.author != msg.sender) {
-            revert UnauthorizedAuthor();
         }
 
         tokenId = nextTokenId++;
