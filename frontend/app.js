@@ -830,6 +830,27 @@ async function checkIntegrity() {
 
     const result = await API.getIntegrity(hash);
 
+    if (result.valid === false) {
+        const box = $("integrity-result");
+
+        box.replaceChildren(
+            element("h3", "Порушення цілісності"),
+            element("p", `Очікуваний SHA-256: ${hash}`),
+            element("p", `Обчислений SHA-256: ${result.actual_hash}`),
+            element("p", "Перевірка API: FAILED"),
+            element("p", "Перевірка браузером: SKIPPED"),
+            element("p", "Видачу пошкодженого файлу заблоковано")
+        );
+
+        status(
+            "Виявлено невідповідність SHA-256",
+            "error"
+        );
+
+        return;
+    }
+
+
     const response = await fetch(
         API.getImageUrl(hash),
         { cache: "no-store" }

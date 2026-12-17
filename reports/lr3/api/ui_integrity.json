@@ -1,0 +1,26 @@
+{
+  "network": "localhost",
+  "chainId": 31337,
+  "image": "103.jpg",
+  "tokenId": 2,
+  "sizeBytes": 13306,
+  "expectedHash": "0xd8be84ee2688947253b7208f86fa784a1c27bc98e9a5dbf021af5b93aca4f45c",
+  "damagedHash": "0x72da2de575f21b71e630eabbb5d7e446feb0ecc5701e6812145155cdcfb80a3d",
+  "restoredHash": "0xd8be84ee2688947253b7208f86fa784a1c27bc98e9a5dbf021af5b93aca4f45c",
+  "changedBytes": 1,
+  "manualObservations": {
+    "originalApi": "PASSED",
+    "originalBrowser": "PASSED",
+    "damagedApi": "FAILED",
+    "damagedBrowser": "SKIPPED",
+    "damagedDownloadHttpStatus": 409,
+    "restoredBrowser": "PASSED"
+  },
+  "restorationChecks": {
+    "apiIntegrityValid": true,
+    "restoredHashMatches": true,
+    "originalBytesRestored": true,
+    "sizePreserved": true
+  },
+  "completed": true
+}
