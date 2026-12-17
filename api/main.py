@@ -184,3 +184,22 @@ def read_audit(image_hash: str):
             status_code=503,
             detail="Blockchain audit unavailable"
         ) from error
+
+
+# PhotoChain frontend
+from pathlib import Path as FrontendPath
+from fastapi.staticfiles import StaticFiles
+
+FRONTEND_DIR = (
+    FrontendPath(__file__).resolve().parents[1]
+    / "frontend"
+)
+
+app.mount(
+    "/frontend",
+    StaticFiles(
+        directory=str(FRONTEND_DIR),
+        html=True
+    ),
+    name="frontend"
+)

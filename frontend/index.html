@@ -1,0 +1,215 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhotoChain</title>
+    <link rel="stylesheet" href="/frontend/styles.css">
+    <script defer src="/frontend/vendor/ethers.umd.min.js"></script>
+    <script defer src="/frontend/api.js"></script>
+    <script defer src="/frontend/wallet.js"></script>
+    <script defer src="/frontend/app.js"></script>
+</head>
+<body>
+
+<header class="header">
+    <div>
+        <h1>PhotoChain</h1>
+        <p>Децентралізована фотобіржа</p>
+    </div>
+    <div class="wallet-panel">
+        <span id="network">Перевірка мережі...</span>
+        <button id="connect-wallet">Підключити MetaMask</button>
+        <span id="wallet-address"></span>
+        <span id="wallet-balance"></span>
+    </div>
+</header>
+
+<main class="container">
+
+    <nav class="tabs">
+        <button id="tab-author" class="active">Кабінет автора</button>
+        <button id="tab-buyer">Кабінет покупця</button>
+        <button id="tab-audit">Історія та цілісність</button>
+    </nav>
+
+    <div id="status" class="status" role="status" aria-live="polite">
+        Ініціалізація застосунку...
+    </div>
+
+    <section id="author-panel">
+
+        <h2>Кабінет автора</h2>
+
+        <div class="columns">
+
+            <article class="card">
+                <h3>1. Завантаження фотографії</h3>
+
+                <label for="image-file">Оберіть зображення</label>
+                <input id="image-file" type="file"
+                       accept="image/jpeg,image/png,image/webp">
+
+                <p class="muted">JPEG, PNG, WEBP. До 20 МіБ.</p>
+
+                <img id="image-preview" class="preview" alt="Фотографія" hidden>
+
+                <button id="upload-image">Завантажити</button>
+
+                <label for="image-hash">SHA-256 зображення</label>
+                <input id="image-hash" readonly>
+
+                <button id="request-analysis" disabled>
+                    Запросити ML-аналіз
+                </button>
+            </article>
+
+            <article class="card">
+                <h3>2. Результат ML-аналізу</h3>
+
+                <label for="request-id">ID запиту</label>
+                <input id="request-id" type="number" min="1">
+
+                <button id="check-request">Перевірити запит</button>
+
+                <label for="decision-id">ID рішення</label>
+                <input id="decision-id" type="number" min="1">
+
+                <button id="load-decision">Отримати рішення</button>
+
+                <div id="decision-result" class="result">
+                    Результат ще не завантажено.
+                </div>
+
+                <button id="mint-nft" disabled>Створити NFT</button>
+            </article>
+
+            <article class="card">
+                <h3>3. Продаж NFT</h3>
+
+                <label for="token-id">ID токена</label>
+                <input id="token-id" type="number" min="1">
+
+                <label for="listing-price">Ціна, ETH</label>
+                <input id="listing-price" type="number"
+                       min="0.000001" step="0.000001" value="0.001">
+
+                <label for="listing-duration">Термін продажу, днів</label>
+                <input id="listing-duration" type="number"
+                       min="1" max="365" value="7">
+
+                <button id="create-listing">Створити оголошення</button>
+
+                <hr>
+
+                <label for="cancel-id">ID оголошення</label>
+                <input id="cancel-id" type="number" min="1">
+
+                <button id="cancel-listing" class="secondary">
+                    Скасувати оголошення
+                </button>
+
+                <hr>
+
+                <h3>Дохід від продажів</h3>
+
+                <p id="withdrawable-balance">Баланс: — ETH</p>
+
+                <button id="refresh-income" class="secondary">
+                    Оновити баланс
+                </button>
+
+                <button id="withdraw-income">Вивести кошти</button>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="buyer-panel" hidden>
+
+        <h2>Кабінет покупця</h2>
+
+        <article class="card">
+            <h3>Пошук фотографій</h3>
+
+            <div class="filters">
+
+                <div>
+                    <label for="filter-category">Категорія</label>
+                    <select id="filter-category">
+                        <option value="">Усі категорії</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="filter-tag">Тег</label>
+                    <select id="filter-tag">
+                        <option value="">Усі теги</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="filter-quality">Мінімальна якість</label>
+                    <input id="filter-quality" type="number"
+                           min="0" max="100" value="0">
+                </div>
+
+                <button id="search-listings">Знайти</button>
+
+            </div>
+        </article>
+
+        <p id="listing-count"></p>
+
+        <div id="listings" class="market-grid"></div>
+
+        <div class="pagination">
+            <button id="previous-page" class="secondary">Назад</button>
+            <span id="page-number">1</span>
+            <button id="next-page" class="secondary">Далі</button>
+        </div>
+
+    </section>
+
+    <section id="audit-panel" hidden>
+
+        <h2>Історія та перевірка цілісності</h2>
+
+        <article class="card">
+
+            <label for="audit-hash">SHA-256 зображення</label>
+            <input id="audit-hash"
+                   placeholder="0x...">
+
+            <div class="actions">
+                <button id="check-integrity">Перевірити цілісність</button>
+                <button id="load-audit">Отримати історію</button>
+            </div>
+
+            <div id="integrity-result" class="result"></div>
+            <div id="audit-result" class="result"></div>
+
+        </article>
+
+    </section>
+
+    <section class="card transaction-panel">
+
+        <h3>Статус транзакцій</h3>
+
+        <div id="transaction-status" aria-live="polite">
+            Транзакції ще не виконувалися.
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    PhotoChain | Ethereum · Machine Learning · NFT
+    <br>
+    <a href="/docs" target="_blank" rel="noopener">Документація API</a>
+</footer>
+
+</body>
+</html>

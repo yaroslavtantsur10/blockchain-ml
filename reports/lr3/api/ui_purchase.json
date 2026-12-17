@@ -1,0 +1,31 @@
+{
+  "network": "localhost",
+  "chainId": 31337,
+  "image": "103.jpg",
+  "imageHash": "0xd8be84ee2688947253b7208f86fa784a1c27bc98e9a5dbf021af5b93aca4f45c",
+  "requestId": 2,
+  "decisionId": 2,
+  "tokenId": 2,
+  "listingId": 2,
+  "author": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+  "buyer": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+  "owner": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+  "priceEth": "0.001",
+  "authorBalanceEth": "0.00095",
+  "platformBalanceEth": "0.00005",
+  "transactionHash": "0xcbd531dbdeec2902ad40fb46c87575068c1d82ebf1edb7276f19560ea5889f88",
+  "blockNumber": 31,
+  "gasUsed": 125851,
+  "checks": {
+    "transactionConfirmed": true,
+    "ownerVerified": true,
+    "listingSold": true,
+    "authorShareVerified": true,
+    "platformShareVerified": true,
+    "auditComplete": true,
+    "realModelUsed": true,
+    "categoryVerified": true,
+    "qualityVerified": true
+  },
+  "completed": true
+}

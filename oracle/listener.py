@@ -65,7 +65,7 @@ class EventListener:
 
         latest = (
             self.worker.w3.eth.block_number
-            - CONFIRMATIONS + 1
+            - (1 if self.worker.w3.eth.chain_id == 31337 else CONFIRMATIONS) + 1
         )
 
         if start > latest:
