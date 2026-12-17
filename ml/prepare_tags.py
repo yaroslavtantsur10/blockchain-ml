@@ -66,7 +66,7 @@ print("Device:", device)
 processor = SegformerImageProcessor.from_pretrained(MODEL, revision=REVISION)
 
 model = SegformerForSemanticSegmentation.from_pretrained(
-    MODEL
+    MODEL, revision=REVISION
 ).to(device).eval()
 
 label_ids = {
@@ -264,4 +264,3 @@ print("\nTAG ANNOTATION SUMMARY")
 print(json.dumps(summary, indent=2))
 
 print("\nAUTOMATIC TAG ANNOTATION PASSED")
-

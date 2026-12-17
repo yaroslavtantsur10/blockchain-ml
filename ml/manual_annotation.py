@@ -172,4 +172,3 @@ ttk.Button(
 
 show_image()
 root.mainloop()
-
