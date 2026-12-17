@@ -1,0 +1,16 @@
+{
+  "model": "baseline_quality",
+  "task": "quality",
+  "selected": false,
+  "evaluation_split": "test",
+  "test_samples": 9600,
+  "training_seconds": 0.3184908999974141,
+  "prediction_seconds": 0.009386300007463433,
+  "prediction_ms_per_image": 0.0009777395841107743,
+  "model_size_bytes": 6720,
+  "sha256": "943cb83e3785531dcb61ced25a73ba745bafa883195c17b33a7dbff348d187ac",
+  "mae": 13.051828175870908,
+  "rmse": 16.501751144731017,
+  "spearman": 0.7048895088186594,
+  "target_source": "synthetic_relative_quality"
+}

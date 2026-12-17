@@ -1,0 +1,16 @@
+{
+  "model": "cnn_quality",
+  "task": "quality",
+  "selected": false,
+  "evaluation_split": "test",
+  "test_samples": 9600,
+  "training_seconds": 983.7013138000038,
+  "prediction_seconds": 2.504535999818472,
+  "prediction_ms_per_image": 0.2608891666477575,
+  "model_size_bytes": 630676,
+  "sha256": "2c3c8f0757cb6b821208060f97dbfd99d578a5f70f7c4581df856a9a4ec9eaba",
+  "mae": 8.069971084594727,
+  "rmse": 10.718070228308141,
+  "spearman": 0.8818490929754018,
+  "target_source": "synthetic_relative_quality"
+}

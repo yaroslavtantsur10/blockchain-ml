@@ -1,0 +1,16 @@
+{
+  "model": "rf_quality_n150_d30",
+  "task": "quality",
+  "selected": true,
+  "evaluation_split": "test",
+  "test_samples": 9600,
+  "training_seconds": 97.28452289999404,
+  "prediction_seconds": 0.11216530000092462,
+  "prediction_ms_per_image": 0.011683885416762982,
+  "model_size_bytes": 13124114,
+  "sha256": "90bf0bfa88aba4ee8fbecf0a79763aab618fa4cbe7a1307c4e062a48d9e9b3cb",
+  "mae": 7.129530681834027,
+  "rmse": 11.155260534770978,
+  "spearman": 0.8614319821021152,
+  "target_source": "synthetic_relative_quality"
+}

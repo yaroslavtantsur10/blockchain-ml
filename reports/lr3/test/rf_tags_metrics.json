@@ -1,0 +1,18 @@
+{
+  "model": "rf_tags",
+  "task": "tags",
+  "selected": false,
+  "evaluation_split": "test",
+  "test_samples": 2997,
+  "training_seconds": 31.998655999996117,
+  "prediction_seconds": 0.5849288000026718,
+  "prediction_ms_per_image": 0.19517143810566293,
+  "model_size_bytes": 19378774,
+  "sha256": "45aeaeabb3edb21d6a651fab7a6719bfec2884eaf043a06a7c79d57115cf32f6",
+  "micro_f1": 0.7932489451476793,
+  "macro_f1": 0.6589826233910487,
+  "mean_average_precision": 0.8080014194436552,
+  "hamming_loss": 0.11444778111444778,
+  "exact_match_accuracy": 0.4444444444444444,
+  "target_source": "automatic_pseudo_labels"
+}

@@ -1,0 +1,18 @@
+{
+  "model": "baseline_tags",
+  "task": "tags",
+  "selected": false,
+  "evaluation_split": "test",
+  "test_samples": 2997,
+  "training_seconds": 2.101867499994114,
+  "prediction_seconds": 0.021691900008590892,
+  "prediction_ms_per_image": 0.007237871207404369,
+  "model_size_bytes": 14657,
+  "sha256": "f09680152ff3c504de05160dae18ce80b8f9d50f0487ede4ccca77b28b69768c",
+  "micro_f1": 0.7779008789423147,
+  "macro_f1": 0.6777608716312589,
+  "mean_average_precision": 0.7621194145480217,
+  "hamming_loss": 0.12541708375041707,
+  "exact_match_accuracy": 0.42208875542208873,
+  "target_source": "automatic_pseudo_labels"
+}

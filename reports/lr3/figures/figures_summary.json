@@ -1,0 +1,20 @@
+{
+  "figures": [
+    "01_learning_category.png",
+    "02_learning_tags.png",
+    "03_learning_quality.png",
+    "04_confusion_matrix.png",
+    "05_roc_category.png",
+    "06_pr_tags.png",
+    "07_feature_importance.png",
+    "08_model_comparison_ci.png",
+    "09_hyperparameter_tuning.png",
+    "10_category_errors.png",
+    "11_quality_errors.png",
+    "12_manual_tag_comparison.png"
+  ],
+  "figure_count": 12,
+  "retraining_performed": false,
+  "bootstrap_repeats": 1000,
+  "manual_tag_samples": 30
+}

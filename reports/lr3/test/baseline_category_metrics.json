@@ -1,0 +1,15 @@
+{
+  "model": "baseline_category",
+  "task": "category",
+  "selected": false,
+  "evaluation_split": "test",
+  "test_samples": 2997,
+  "training_seconds": 7.700819599995157,
+  "prediction_seconds": 0.017559600004460663,
+  "prediction_ms_per_image": 0.005859059060547436,
+  "model_size_bytes": 11822,
+  "sha256": "8a9bf45e780c3742e37188c17bd719978e5d1ae7a075515324d2c10bde94ce4c",
+  "accuracy": 0.7620954287620955,
+  "macro_f1": 0.761198059393152,
+  "balanced_accuracy": 0.7616439328742054
+}

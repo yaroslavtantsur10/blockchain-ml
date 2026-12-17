@@ -1,0 +1,15 @@
+{
+  "model": "rf_category",
+  "task": "category",
+  "selected": false,
+  "evaluation_split": "test",
+  "test_samples": 2997,
+  "training_seconds": 3.5754323000001023,
+  "prediction_seconds": 0.04074389999732375,
+  "prediction_ms_per_image": 0.013594894894001919,
+  "model_size_bytes": 6155799,
+  "sha256": "dc0d9561956bc196aa91f3ab8ef50d37394d40f72c6b7f51ef9446fb15c06cde",
+  "accuracy": 0.7537537537537538,
+  "macro_f1": 0.7550689267462292,
+  "balanced_accuracy": 0.7545560345415468
+}

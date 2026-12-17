@@ -1,0 +1,15 @@
+{
+  "model": "cnn_category",
+  "task": "category",
+  "selected": true,
+  "evaluation_split": "test",
+  "test_samples": 2997,
+  "training_seconds": 390.0310264999862,
+  "prediction_seconds": 0.9680965000297874,
+  "prediction_ms_per_image": 0.32302185519846094,
+  "model_size_bytes": 633267,
+  "sha256": "815a29a06cd0ea95adbd6ffa34e8c0eea03f849da9cd66a7960b2617adacda0f",
+  "accuracy": 0.8188188188188188,
+  "macro_f1": 0.8203675368165296,
+  "balanced_accuracy": 0.8163696252556453
+}

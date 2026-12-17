@@ -1,0 +1,30 @@
+{
+  "model": "cnn_tags",
+  "samples": 30,
+  "binary_decisions": 240,
+  "threshold": 0.5,
+  "target_source": "manual_annotations",
+  "threshold_tuned_on_manual_sample": false,
+  "cnn_vs_manual": {
+    "macro_f1": 0.3672008547008547,
+    "micro_f1": 0.40404040404040403,
+    "hamming_loss": 0.24583333333333332,
+    "exact_match_accuracy": 0.03333333333333333,
+    "label_agreement": 0.7541666666666667
+  },
+  "automatic_vs_manual": {
+    "macro_f1": 0.3820054945054945,
+    "micro_f1": 0.4117647058823529,
+    "hamming_loss": 0.25,
+    "exact_match_accuracy": 0.13333333333333333,
+    "label_agreement": 0.75
+  },
+  "unsupported_manual_tags": [
+    "vegetation"
+  ],
+  "limitations": [
+    "Small sample of 30 test images",
+    "Single human annotator",
+    "Not a representative expert benchmark"
+  ]
+}
