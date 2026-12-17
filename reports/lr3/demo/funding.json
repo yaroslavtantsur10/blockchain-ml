@@ -1,0 +1,19 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "administrator": "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4",
+  "transfers": [
+    {
+      "account": "Author",
+      "address": "0xC10DdCBf1719C2E21307FE9D5058E12D1352a766",
+      "amountEth": "0.003366977058992118",
+      "transactionHash": "0x39676dabaaad1312e91fb1f02aa4956105b8b3dee79ef499b09b5f9a0416c75f",
+      "explorer": "https://sepolia.etherscan.io/tx/0x39676dabaaad1312e91fb1f02aa4956105b8b3dee79ef499b09b5f9a0416c75f",
+      "status": "confirmed",
+      "gasUsed": "21000",
+      "balanceAfter": "0.004"
+    }
+  ],
+  "completed": true,
+  "adminBalanceAfter": "0.033112748612083716"
+}

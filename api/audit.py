@@ -1,4 +1,4 @@
-﻿from web3 import Web3
+from web3 import Web3
 
 from api import config
 
@@ -21,11 +21,137 @@ def get_image_audit(image_hash):
     if config.CHAIN_ID == 31337:
         start = 0
     else:
-        start = 12351000
+        start = 12350931
 
     events = []
 
+    def first_block(begin, predicate):
+
+        left = begin
+        right = latest
+
+        if not predicate(right):
+            raise ValueError("Historical record not found")
+
+        while left < right:
+
+            middle = (left + right) // 2
+
+            if predicate(middle):
+                right = middle
+            else:
+                left = middle + 1
+
+        return left
+
+    def read_event(event, filters, block):
+
+        logs = event.get_logs(
+            from_block=block,
+            to_block=block,
+            argument_filters=filters
+        )
+
+        if len(logs) != 1:
+            raise ValueError("Expected exactly one event")
+
+        return logs
+
+    def collect_sepolia(event, filters):
+
+        name = event.event_name
+
+        definitions = {
+            "AnalysisRequested": (
+                registry.functions.nextRequestId,
+                "requestId",
+                12350931
+            ),
+            "DecisionRecorded": (
+                registry.functions.nextDecisionId,
+                "decisionId",
+                12350931
+            ),
+            "ImageMinted": (
+                nft.functions.nextTokenId,
+                "tokenId",
+                12350933
+            ),
+            "ListingCreated": (
+                market.functions.nextListingId,
+                "listingId",
+                12350935
+            )
+        }
+
+        if name in definitions:
+
+            counter, id_key, begin = definitions[name]
+
+            result = []
+
+            count = counter().call(
+                block_identifier=latest
+            )
+
+            for record_id in range(1, count):
+
+                block = first_block(
+                    begin,
+                    lambda b: counter().call(
+                        block_identifier=b
+                    ) > record_id
+                )
+
+                logs = read_event(
+                    event,
+                    {id_key: record_id},
+                    block
+                )
+
+                for log in logs:
+
+                    matches = all(
+                        str(normalize(log["args"][key])).lower()
+                        == str(value).lower()
+                        for key, value in filters.items()
+                    )
+
+                    if matches:
+                        result.append(log)
+
+            return result
+
+        states = {
+            "ListingSold": 2,
+            "ListingCancelled": 3,
+            "ListingExpired": 4
+        }
+
+        listing_id = filters["listingId"]
+        expected = states[name]
+
+        def listing_state(block):
+
+            return market.functions.listings(
+                listing_id
+            ).call(block_identifier=block)[5]
+
+        if listing_state(latest) != expected:
+            return []
+
+        block = first_block(
+            12350935,
+            lambda b: listing_state(b) == expected
+        )
+
+        return read_event(event, filters, block)
+
     def collect(event, filters):
+
+        if config.CHAIN_ID == 11155111:
+            return collect_sepolia(event, filters)
+
 
         result = []
 

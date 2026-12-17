@@ -197,9 +197,23 @@ function showPanel(name) {
     }
 }
 
+let walletConnecting = false;
+
 async function connectWallet() {
 
+    if (walletConnecting) {
+        return;
+    }
+
+    walletConnecting = true;
+    $("connect-wallet").disabled = true;
+
+    try {
+
+
     const account = await Wallet.connect(state.config);
+
+    await Wallet.assertReady();
 
     $("wallet-address").textContent = account.address;
 
@@ -211,9 +225,24 @@ async function connectWallet() {
     status("Гаманець підключено", "success");
 
     updateControls();
+
+    } catch (error) {
+        walletConnecting = false;
+        resetWallet();
+        throw error;
+    } finally {
+        walletConnecting = false;
+        $("connect-wallet").disabled = false;
+        updateControls();
+    }
 }
 
 function resetWallet() {
+
+    if (walletConnecting) {
+        return;
+    }
+
 
     Wallet.disconnect();
 

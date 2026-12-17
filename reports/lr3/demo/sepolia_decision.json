@@ -1,0 +1,52 @@
+﻿{
+    "decisionId":  2,
+    "author":  "0xC10DdCBf1719C2E21307FE9D5058E12D1352a766",
+    "imageHash":  "0xd8be84ee2688947253b7208f86fa784a1c27bc98e9a5dbf021af5b93aca4f45c",
+    "modelId":  2,
+    "modelHash":  "0x649e8c56a2e9380c16e884b50025f33d3d079831d76dd8d36af04213ab392661",
+    "modelVersion":  "1.0.0",
+    "quality":  84,
+    "confidence":  9898,
+    "confidencePercent":  98.98,
+    "category":  "buildings",
+    "tags":  [
+                 "sky",
+                 "architecture",
+                 "urban"
+             ],
+    "tagsMask":  9729,
+    "detailsAvailable":  true,
+    "transactionHash":  "0x4b991c3690974c64fb383032f2137ee5ff0634212005bc5db7a424bf6c38d66d",
+    "transactionUrl":  "https://sepolia.etherscan.io/tx/0x4b991c3690974c64fb383032f2137ee5ff0634212005bc5db7a424bf6c38d66d",
+    "categoryProbabilities":  {
+                                  "buildings":  0.9898430705070496,
+                                  "forest":  2.7647762181004509E-05,
+                                  "glacier":  0.0002395704505033791,
+                                  "mountain":  0.0002364393149036914,
+                                  "sea":  0.004404182080179453,
+                                  "street":  0.005249183624982834
+                              },
+    "tagProbabilities":  {
+                             "water":  0.10746017843484879,
+                             "vegetation":  0.20081311464309692,
+                             "snow_ice":  0.0013317955890670419,
+                             "sky":  0.9581940174102783,
+                             "architecture":  0.9431140422821045,
+                             "road":  0.25160154700279236,
+                             "rocks":  0.0036043310537934303,
+                             "urban":  0.9201905727386475
+                         },
+    "qualityFactors":  {
+                           "brightness":  0.5195176005363464,
+                           "contrast":  0.25458335876464844,
+                           "sharpness":  0.026636654511094093,
+                           "edge_density":  0.1845703125,
+                           "dark_fraction":  0.005126953125,
+                           "bright_fraction":  0.1395263671875
+                       },
+    "qualityTarget":  "synthetic_relative_quality",
+    "inferenceSeconds":  0.6795773000048939,
+    "blockNumber":  12357365,
+    "gasUsed":  595132,
+    "isStub":  false
+}

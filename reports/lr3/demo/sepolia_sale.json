@@ -1,0 +1,33 @@
+{
+  "chainId": 11155111,
+  "tokenId": 2,
+  "listingId": 2,
+  "decisionId": 2,
+  "owner": "0x7425f8CaAA689b66008f76d8Ce63247D0150b65c",
+  "author": "0xC10DdCBf1719C2E21307FE9D5058E12D1352a766",
+  "buyer": "0x7425f8CaAA689b66008f76d8Ce63247D0150b65c",
+  "imageHash": "0xd8be84ee2688947253b7208f86fa784a1c27bc98e9a5dbf021af5b93aca4f45c",
+  "listingState": 2,
+  "priceWei": "1000000000000000",
+  "sellerAmountWei": "950000000000000",
+  "platformFeeWei": "50000000000000",
+  "transactionHash": "0x8721e41f142d8e0adf46c84560ac1b7804c13e292e68da54ce58606261d6b504",
+  "blockNumber": 12357401,
+  "gasUsed": 302859,
+  "checks": {
+    "chainVerified": true,
+    "ownerIsBuyer": true,
+    "listingSold": true,
+    "tokenVerified": true,
+    "sellerVerified": true,
+    "buyerVerified": true,
+    "imageHashVerified": true,
+    "decisionVerified": true,
+    "priceVerified": true,
+    "sellerAmountVerified": true,
+    "platformFeeVerified": true,
+    "splitVerified": true,
+    "transactionConfirmed": true
+  },
+  "completed": true
+}
