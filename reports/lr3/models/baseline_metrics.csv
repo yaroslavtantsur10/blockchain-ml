@@ -1,0 +1,4 @@
+model,training_samples,validation_samples,feature_count,training_seconds,prediction_seconds,prediction_ms_per_image,model_size_bytes,serialization_check_passed,evaluation_split,accuracy,macro_f1,balanced_accuracy,micro_f1,mean_average_precision,hamming_loss,exact_match_accuracy,target_source,mae,rmse,spearman,predictions_clipped_to_0_100
+baseline_category,11204,2802,157,7.700819599995157,0.004156099996180274,0.0014832619543826816,11822,True,validation,0.7605281941470379,0.7611209839951579,0.7608487474196123,,,,,,,,,
+baseline_tags,11204,2802,157,2.101867499994114,0.00605090000317432,0.00215949322026207,14657,True,validation,,0.676877220398586,,0.7794117647058824,0.7635293083753347,0.12446466809421841,0.4179157744468237,automatic_pseudo_labels,,,,
+baseline_quality,28800,9600,157,0.3184908999974141,0.008143300001393072,0.0008482604168117783,6720,True,validation,,,,,,,,synthetic_relative_quality,13.210979106920496,16.66272369817297,0.7011342197764084,True
