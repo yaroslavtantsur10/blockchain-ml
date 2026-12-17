@@ -1,0 +1,22 @@
+{
+  "manual_images": 30,
+  "tags_per_image": 8,
+  "binary_decisions": 240,
+  "micro_f1": 0.4117647058823529,
+  "macro_f1": 0.3820054945054945,
+  "hamming_loss": 0.25,
+  "exact_match_accuracy": 0.13333333333333333,
+  "label_agreement": 0.75,
+  "category_counts": {
+    "buildings": 7,
+    "glacier": 6,
+    "mountain": 6,
+    "street": 4,
+    "sea": 4,
+    "forest": 3
+  },
+  "unsupported_tags": [
+    "vegetation"
+  ],
+  "manual_validation_completed": true
+}

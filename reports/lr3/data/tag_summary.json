@@ -1,0 +1,73 @@
+{
+  "images": 17003,
+  "model": "nvidia/segformer-b0-finetuned-ade-512-512",
+  "model_revision": "489d5cd81a0b59fab9b7ea758d3548ebe99677da",
+  "device": "cuda",
+  "batch_size": 8,
+  "image_size": 256,
+  "annotation_source": "automatic_pseudo_labels",
+  "tag_classes": {
+    "water": [
+      "water",
+      "sea",
+      "river",
+      "lake",
+      "waterfall"
+    ],
+    "vegetation": [
+      "tree",
+      "grass",
+      "plant",
+      "field",
+      "flower",
+      "palm"
+    ],
+    "sky": [
+      "sky"
+    ],
+    "architecture": [
+      "building",
+      "house",
+      "skyscraper",
+      "tower",
+      "bridge"
+    ],
+    "road": [
+      "road",
+      "sidewalk",
+      "path",
+      "runway",
+      "dirt track"
+    ],
+    "rocks": [
+      "rock"
+    ],
+    "urban": [
+      "building",
+      "skyscraper",
+      "road",
+      "sidewalk",
+      "streetlight",
+      "traffic light"
+    ]
+  },
+  "thresholds": {
+    "water": 0.05,
+    "vegetation": 0.05,
+    "snow_ice": 0.08,
+    "sky": 0.05,
+    "architecture": 0.05,
+    "road": 0.05,
+    "rocks": 0.03,
+    "urban": 0.1
+  },
+  "snow_ice_method": "natural_region_hsv_heuristic",
+  "mean_tags_per_image": 2.402458389695936,
+  "images_without_tags": 235,
+  "images_with_multiple_tags": 12849,
+  "processing_seconds": 315.371,
+  "tags_sha256": "cf41eb86a9d0751dd068e6dae182a97c4b74230625ebcda8a75e685173af5931",
+  "manual_validation_completed": false,
+  "structural_validation_passed": true,
+  "peak_vram_mib": 351.22
+}

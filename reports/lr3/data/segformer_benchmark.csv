@@ -1,0 +1,5 @@
+batch_size,images,seconds,images_per_second,peak_vram_mib,estimated_minutes
+1,32,1.721,18.60,60.19,15.24
+2,32,0.529,60.54,98.88,4.68
+4,32,0.480,66.64,173.35,4.25
+8,32,0.377,84.84,324.94,3.34
