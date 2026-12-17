@@ -1,0 +1,73 @@
+{
+  "chainId": 31337,
+  "imageFile": "10004.jpg",
+  "imageHash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+  "requestId": 1,
+  "requestTransactionHash": "0x855af63f1680b51649fad65e9fdc752b8589812ce962cdad7d3eadd81d1661b9",
+  "requestGasUsed": 77696,
+  "decision": {
+    "requestId": 1,
+    "author": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "modelId": 1,
+    "prediction": {
+      "imageHash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+      "modelHash": "0x649e8c56a2e9380c16e884b50025f33d3d079831d76dd8d36af04213ab392661",
+      "modelVersion": "1.0.0",
+      "category": "street",
+      "tags": [
+        "sky",
+        "architecture",
+        "urban"
+      ],
+      "tagsMask": 9760,
+      "quality": 64,
+      "qualityRaw": 64.37815958815959,
+      "confidence": 7698,
+      "confidencePercent": 76.98,
+      "categoryProbabilities": {
+        "buildings": 0.10967536270618439,
+        "forest": 0.008943922817707062,
+        "glacier": 0.024013521149754524,
+        "mountain": 0.021921761333942413,
+        "sea": 0.06564299017190933,
+        "street": 0.769802451133728
+      },
+      "tagProbabilities": {
+        "water": 0.12167561799287796,
+        "vegetation": 0.2383047640323639,
+        "snow_ice": 0.003688219003379345,
+        "sky": 0.7870742082595825,
+        "architecture": 0.8719008564949036,
+        "road": 0.06108555197715759,
+        "rocks": 0.01961463689804077,
+        "urban": 0.8313077092170715
+      },
+      "qualityFactors": {
+        "brightness": 0.47814247012138367,
+        "contrast": 0.16938631236553192,
+        "sharpness": 0.0613442026078701,
+        "edge_density": 0.4437255859375,
+        "dark_fraction": 0.013671875,
+        "bright_fraction": 0.00164794921875
+      },
+      "qualityTarget": "synthetic_relative_quality",
+      "device": "cuda",
+      "inferenceSeconds": 0.020198600002913736,
+      "isStub": false
+    },
+    "estimatedGas": 154132,
+    "status": "confirmed",
+    "decisionId": 1,
+    "transactionHash": "0x24517fe6fac6628d4187e54c9c294e78297553db775e303f8a4cd52c28be838c",
+    "blockNumber": 22,
+    "gasUsed": 154132,
+    "totalSeconds": 0.10973809999995865
+  },
+  "imageIntegrityPassed": true,
+  "dryRunPassed": true,
+  "eventProcessingPassed": true,
+  "journalVerified": true,
+  "idempotencyPassed": true,
+  "onChainVerified": true,
+  "completed": true
+}

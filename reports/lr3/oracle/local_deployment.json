@@ -1,0 +1,44 @@
+{
+  "chainId": 31337,
+  "rpcUrl": "http://127.0.0.1:8545",
+  "contracts": {
+    "MLRegistry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "ImageNFT": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+    "Marketplace": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+  },
+  "accounts": {
+    "admin": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "author": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "buyer": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+    "oracle": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+    "platform": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65"
+  },
+  "modelId": 1,
+  "modelHash": "0x649e8c56a2e9380c16e884b50025f33d3d079831d76dd8d36af04213ab392661",
+  "modelVersion": "1.0.0",
+  "isStub": false,
+  "transactions": {
+    "MLRegistry": {
+      "transactionHash": "0x1a73cb20edd7148fc514ff646b9925f783f525c706351f2de5eae25fe27bdaa1",
+      "blockNumber": 1,
+      "gasUsed": "1268926"
+    },
+    "ImageNFT": {
+      "transactionHash": "0x40e25a28ad16e004515bec926864ae7f15c965dd98cd1d38a66c9832b8516e7c",
+      "blockNumber": 2,
+      "gasUsed": "1752301"
+    },
+    "Marketplace": {
+      "transactionHash": "0xdd8ad04cf16a1bcf8532f8e03888f11a60f70fa65e2035d19310670e420860aa",
+      "blockNumber": 3,
+      "gasUsed": "1446957"
+    },
+    "registerModel": {
+      "transactionHash": "0xa34e6666b16bcf397fdc278f16b4cb4207c1dd62a2f31bcecd9431aef3abd111",
+      "blockNumber": 4,
+      "gasUsed": "102022"
+    }
+  },
+  "verified": true,
+  "completed": true
+}
