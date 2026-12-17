@@ -1,0 +1,77 @@
+{
+  "imageHash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+  "chainId": 31337,
+  "source": "blockchain",
+  "fromBlock": 0,
+  "toBlock": 25,
+  "total": 4,
+  "events": [
+    {
+      "event": "AnalysisRequested",
+      "contractAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "blockNumber": 5,
+      "logIndex": 0,
+      "transactionHash": "0x855af63f1680b51649fad65e9fdc752b8589812ce962cdad7d3eadd81d1661b9",
+      "transactionUrl": null,
+      "data": {
+        "requestId": 1,
+        "author": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "imageHash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6"
+      }
+    },
+    {
+      "event": "DecisionRecorded",
+      "contractAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "blockNumber": 22,
+      "logIndex": 0,
+      "transactionHash": "0x24517fe6fac6628d4187e54c9c294e78297553db775e303f8a4cd52c28be838c",
+      "transactionUrl": null,
+      "data": {
+        "decisionId": 1,
+        "requestId": 1,
+        "modelId": 1,
+        "imageHash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+        "tagsMask": 9760,
+        "quality": 64,
+        "confidence": 7698
+      }
+    },
+    {
+      "event": "ImageMinted",
+      "contractAddress": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+      "blockNumber": 23,
+      "logIndex": 2,
+      "transactionHash": "0x3babb15323ee6578776407b07b26df98380158bc8990175849830bca49aeeb2b",
+      "transactionUrl": null,
+      "data": {
+        "tokenId": 1,
+        "author": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "imageHash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+        "decisionId": 1
+      }
+    },
+    {
+      "event": "ListingCreated",
+      "contractAddress": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+      "blockNumber": 25,
+      "logIndex": 1,
+      "transactionHash": "0x21262136b011e6b97354be8d6df50a13a823f914d18849e60120a8489e25267e",
+      "transactionUrl": null,
+      "data": {
+        "listingId": 1,
+        "tokenId": 1,
+        "seller": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "price": 1000000000000000,
+        "expiresAt": 1798125300,
+        "feeSnapshot": 500
+      }
+    }
+  ],
+  "checks": {
+    "eventCount": true,
+    "eventOrder": true,
+    "invalidHashRejected": true,
+    "unknownImageEmpty": true
+  },
+  "completed": true
+}

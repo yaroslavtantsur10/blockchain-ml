@@ -1,0 +1,17 @@
+{
+  "network": "hardhat",
+  "concurrentUsers": 10,
+  "rounds": 10,
+  "requests": 100,
+  "successfulRequests": 100,
+  "activeListings": 1,
+  "meanSeconds": 0.515858771000494,
+  "medianSeconds": 0.44305719999829307,
+  "p95Seconds": 0.7817215300005046,
+  "minSeconds": 0.32457489999069367,
+  "maxSeconds": 0.802130500000203,
+  "totalSeconds": 5.408796799994889,
+  "requestsPerSecond": 18.4884002298061,
+  "targetP95Seconds": 1.0,
+  "nfr06Passed": true
+}

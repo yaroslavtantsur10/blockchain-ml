@@ -1,0 +1,30 @@
+{
+  "chainId": 31337,
+  "imageHash": "0xcfcf69a15267f9fefc9c150db868a6550e6c0ccd66655748913b09473d0292f6",
+  "decisionId": 1,
+  "tokenId": 1,
+  "listingId": 1,
+  "seller": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+  "priceWei": "1000000000000000",
+  "priceEth": "0.001",
+  "expiresAt": 1798125300,
+  "transactions": {
+    "mint": {
+      "transactionHash": "0x3babb15323ee6578776407b07b26df98380158bc8990175849830bca49aeeb2b",
+      "blockNumber": 23,
+      "gasUsed": "275345"
+    },
+    "approve": {
+      "transactionHash": "0x9c08e5409771ff572aafa101248ef92f4c6e012944a633606c07608a1c570b74",
+      "blockNumber": 24,
+      "gasUsed": "48635"
+    },
+    "createListing": {
+      "transactionHash": "0x21262136b011e6b97354be8d6df50a13a823f914d18849e60120a8489e25267e",
+      "blockNumber": 25,
+      "gasUsed": "161707"
+    }
+  },
+  "escrowVerified": true,
+  "completed": true
+}
