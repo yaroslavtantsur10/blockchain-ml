@@ -1,0 +1,8 @@
+category,train,validation,test,total
+buildings,1750,437,436,2623
+forest,1815,454,474,2743
+glacier,1918,480,552,2950
+mountain,2003,501,525,3029
+sea,1817,455,510,2782
+street,1901,475,500,2876
+TOTAL,11204,2802,2997,17003

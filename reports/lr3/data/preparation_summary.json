@@ -1,0 +1,24 @@
+{
+  "random_state": 42,
+  "scanned_images": 17034,
+  "valid_before_cleaning": 17034,
+  "invalid_images": 0,
+  "excluded_images": 31,
+  "exclusion_reasons": {
+    "conflicting_labels": 26,
+    "duplicate_pixels": 5
+  },
+  "clean_images": 17003,
+  "train": 11204,
+  "validation": 2802,
+  "test": 2997,
+  "hash_overlaps": {
+    "image_hash_train_validation": 0,
+    "image_hash_train_test": 0,
+    "image_hash_validation_test": 0,
+    "pixel_hash_train_validation": 0,
+    "pixel_hash_train_test": 0,
+    "pixel_hash_validation_test": 0
+  },
+  "leakage_check_passed": true
+}
