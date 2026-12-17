@@ -1,0 +1,22 @@
+{
+  "model_version": "1.0.0",
+  "model_hash": "0x649e8c56a2e9380c16e884b50025f33d3d079831d76dd8d36af04213ab392661",
+  "device": "cuda",
+  "samples": 30,
+  "model_load_seconds": 1.2987981000042055,
+  "warmup_performed": true,
+  "mean_seconds": 0.020849469998696198,
+  "median_seconds": 0.01938904999406077,
+  "p95_seconds": 0.028724774994043384,
+  "max_seconds": 0.036392800000612624,
+  "min_seconds": 0.01706590001413133,
+  "nfr05_limit_seconds": 2.0,
+  "nfr05_passed_on_sample": true,
+  "negative_checks": {
+    "empty_image": true,
+    "invalid_image": true
+  },
+  "repeat_prediction_passed": true,
+  "contract_format_validated": true,
+  "retraining_performed": false
+}

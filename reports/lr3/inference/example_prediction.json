@@ -1,0 +1,47 @@
+{
+  "imageHash": "0x856b2d2e16e413f6bca77fd66c270acfab14f55a0b67a822eee4c2d384345f3e",
+  "modelHash": "0x649e8c56a2e9380c16e884b50025f33d3d079831d76dd8d36af04213ab392661",
+  "modelVersion": "1.0.0",
+  "category": "buildings",
+  "tags": [
+    "sky",
+    "architecture",
+    "road",
+    "urban"
+  ],
+  "tagsMask": 11777,
+  "quality": 75,
+  "qualityRaw": 75.22669443805871,
+  "confidence": 8961,
+  "confidencePercent": 89.61,
+  "categoryProbabilities": {
+    "buildings": 0.8960607647895813,
+    "forest": 0.0001696146937320009,
+    "glacier": 0.002379685640335083,
+    "mountain": 0.00045257812598720193,
+    "sea": 0.031063921749591827,
+    "street": 0.06987341493368149
+  },
+  "tagProbabilities": {
+    "water": 0.16699783504009247,
+    "vegetation": 0.27056771516799927,
+    "snow_ice": 0.0015134288696572185,
+    "sky": 0.859161913394928,
+    "architecture": 0.9118949174880981,
+    "road": 0.602736234664917,
+    "rocks": 0.010130527429282665,
+    "urban": 0.9137198328971863
+  },
+  "qualityFactors": {
+    "brightness": 0.3894851803779602,
+    "contrast": 0.24612180888652802,
+    "sharpness": 0.036949511617422104,
+    "edge_density": 0.29803466796875,
+    "dark_fraction": 0.107666015625,
+    "bright_fraction": 0.02783203125
+  },
+  "qualityTarget": "synthetic_relative_quality",
+  "device": "cuda",
+  "inferenceSeconds": 0.019279400003142655,
+  "isStub": false
+}
