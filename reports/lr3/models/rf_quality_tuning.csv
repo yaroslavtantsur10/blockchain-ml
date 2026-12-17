@@ -1,0 +1,4 @@
+model,n_estimators,max_depth,min_samples_leaf,max_features,mae,rmse,spearman,training_seconds,prediction_seconds,model_size_bytes,evaluation_split,random_state,training_samples,validation_samples,prediction_ms_per_image,serialization_check_passed,target_source,test_evaluated
+rf_quality,100,20,2,0.5,7.353751486033927,11.382108395829311,0.8575958577127551,73.89447130000917,0.12003739998908713,6488618,validation,,,,,,,
+rf_quality_n100_d15,100,15,2,0.5,7.608789577727418,11.70998764576479,0.8486013740003135,52.93947210001352,0.0631163999933051,3817568,validation,42.0,28800.0,9600.0,0.006574624999302614,True,synthetic_relative_quality,False
+rf_quality_n150_d30,150,30,2,0.5,7.33486238545037,11.341242928451017,0.8600118201665081,97.28452289999404,0.11571460000413936,13124114,validation,42.0,28800.0,9600.0,0.012053604167097848,True,synthetic_relative_quality,False

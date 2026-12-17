@@ -1,0 +1,21 @@
+{
+  "model": "rf_quality_n150_d30",
+  "n_estimators": 150,
+  "max_depth": 30,
+  "min_samples_leaf": 2,
+  "max_features": 0.5,
+  "random_state": 42,
+  "training_samples": 28800,
+  "validation_samples": 9600,
+  "mae": 7.33486238545037,
+  "rmse": 11.341242928451017,
+  "spearman": 0.8600118201665081,
+  "training_seconds": 97.28452289999404,
+  "prediction_seconds": 0.11571460000413936,
+  "prediction_ms_per_image": 0.012053604167097848,
+  "model_size_bytes": 13124114,
+  "serialization_check_passed": true,
+  "evaluation_split": "validation",
+  "target_source": "synthetic_relative_quality",
+  "test_evaluated": false
+}

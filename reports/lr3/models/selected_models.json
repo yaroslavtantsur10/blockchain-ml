@@ -1,0 +1,30 @@
+{
+  "random_state": 42,
+  "selection_split": "validation",
+  "test_evaluated": false,
+  "category": {
+    "model": "cnn_category",
+    "file": "ml/models/cnn_category.pt",
+    "selection_metric": "macro_f1",
+    "validation_score": 0.8193712953996171,
+    "sha256": "815a29a06cd0ea95adbd6ffa34e8c0eea03f849da9cd66a7960b2617adacda0f",
+    "size_bytes": 633267
+  },
+  "tags": {
+    "model": "cnn_tags",
+    "file": "ml/models/cnn_tags.pt",
+    "selection_metric": "macro_f1",
+    "validation_score": 0.765048023791844,
+    "threshold": 0.5,
+    "sha256": "edc666413112f5a8c4bc1d6c5606fcf1eede227029ac393f2c62201a6f884482",
+    "size_bytes": 634167
+  },
+  "quality": {
+    "model": "rf_quality_n150_d30",
+    "file": "ml/models/rf_quality_n150_d30.joblib",
+    "selection_metric": "mae",
+    "validation_score": 7.33486238545037,
+    "sha256": "90bf0bfa88aba4ee8fbecf0a79763aab618fa4cbe7a1307c4e062a48d9e9b3cb",
+    "size_bytes": 13124114
+  }
+}
