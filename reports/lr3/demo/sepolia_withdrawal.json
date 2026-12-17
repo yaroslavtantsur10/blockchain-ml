@@ -1,0 +1,17 @@
+{
+  "chainId": 11155111,
+  "author": "0xC10DdCBf1719C2E21307FE9D5058E12D1352a766",
+  "amountWei": "950000000000000",
+  "amountEth": "0.00095",
+  "remainingBalanceWei": "0",
+  "transactionHash": "0x84473f6e2a368ca88f461b85c83429d94ceb460a1831801ce7c20a734bb3462a",
+  "blockNumber": 12357652,
+  "gasUsed": 40608,
+  "checks": {
+    "transactionConfirmed": true,
+    "positiveAmount": true,
+    "authorVerified": true,
+    "remainingBalanceZero": true
+  },
+  "completed": true
+}

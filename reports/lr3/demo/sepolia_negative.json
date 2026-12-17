@@ -1,0 +1,133 @@
+{
+  "chainId": 11155111,
+  "method": "eth_call",
+  "transactionsSubmitted": 0,
+  "checks": [
+    {
+      "scenario": "Repeated purchase of sold NFT",
+      "listingId": 2,
+      "expectedError": "ListingNotActive()",
+      "errorSelector": "0x66cb03e9",
+      "passed": true
+    },
+    {
+      "scenario": "Duplicate NFT minting",
+      "tokenId": 2,
+      "expectedError": "ImageAlreadyMinted()",
+      "errorSelector": "0x8227bff4",
+      "passed": true
+    }
+  ],
+  "apiChecks": [
+    {
+      "scenario": "Unknown ML decision",
+      "expectedStatus": 404,
+      "actualStatus": 404,
+      "response": {
+        "detail": "Decision not found"
+      },
+      "passed": true
+    },
+    {
+      "scenario": "Invalid SHA-256",
+      "expectedStatus": 400,
+      "actualStatus": 400,
+      "response": {
+        "detail": "Invalid SHA-256 hash"
+      },
+      "passed": true
+    },
+    {
+      "scenario": "Invalid image format",
+      "expectedStatus": 400,
+      "actualStatus": 400,
+      "response": {
+        "detail": "Invalid or corrupted image"
+      },
+      "passed": true
+    }
+  ],
+  "initialApiChecks": [
+    {
+      "scenario": "Unknown ML decision",
+      "expectedStatus": [
+        404
+      ],
+      "actualStatus": 503,
+      "response": {
+        "detail": "Blockchain unavailable"
+      },
+      "passed": false
+    },
+    {
+      "scenario": "Invalid SHA-256",
+      "expectedStatus": [
+        422
+      ],
+      "actualStatus": 400,
+      "response": {
+        "detail": "Invalid SHA-256 hash"
+      },
+      "passed": false
+    },
+    {
+      "scenario": "Invalid image format",
+      "expectedStatus": [
+        400,
+        415,
+        422
+      ],
+      "actualStatus": 400,
+      "response": {
+        "detail": "Invalid or corrupted image"
+      },
+      "passed": true
+    }
+  ],
+  "rpcStability": [
+    {
+      "attempt": 1,
+      "existingStatus": 200,
+      "missingStatus": 404,
+      "passed": true
+    },
+    {
+      "attempt": 2,
+      "existingStatus": 200,
+      "missingStatus": 404,
+      "passed": true
+    },
+    {
+      "attempt": 3,
+      "existingStatus": 200,
+      "missingStatus": 404,
+      "passed": true
+    },
+    {
+      "attempt": 4,
+      "existingStatus": 200,
+      "missingStatus": 404,
+      "passed": true
+    },
+    {
+      "attempt": 5,
+      "existingStatus": 200,
+      "missingStatus": 404,
+      "passed": true
+    }
+  ],
+  "rpcMaxAttempts": 3,
+  "walletRejection": {
+    "operation": "requestAnalysis",
+    "message": "Transaction or connection rejected",
+    "nextRequestId": 3,
+    "nextDecisionId": 3,
+    "newRequestCreated": false,
+    "passed": true
+  },
+  "integrityTampering": {
+    "network": "localhost",
+    "report": "reports/lr3/api/ui_integrity.json",
+    "passed": true
+  }
+}

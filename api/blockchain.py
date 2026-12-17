@@ -1,4 +1,5 @@
-﻿import json
+import json
+import time
 
 from functools import lru_cache
 
@@ -51,27 +52,27 @@ def check_network():
 
     w3 = get_web3()
 
-    try:
+    for attempt in range(3):
 
-        if not w3.is_connected():
-            raise BlockchainUnavailable(
-                "Blockchain is unavailable"
-            )
+        try:
+            chain_id = w3.eth.chain_id
 
-        if w3.eth.chain_id != config.CHAIN_ID:
+        except Exception as error:
+
+            if attempt == 2:
+                raise BlockchainUnavailable(
+                    "Blockchain connection failed"
+                ) from error
+
+            time.sleep(0.5 * (2 ** attempt))
+            continue
+
+        if chain_id != config.CHAIN_ID:
             raise BlockchainUnavailable(
                 "Incorrect blockchain network"
             )
 
-    except BlockchainUnavailable:
-        raise
-
-    except Exception as error:
-        raise BlockchainUnavailable(
-            "Blockchain connection failed"
-        ) from error
-
-    return w3
+        return w3
 
 
 def decode_tags(mask):

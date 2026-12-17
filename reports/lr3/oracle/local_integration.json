@@ -52,7 +52,7 @@
       },
       "qualityTarget": "synthetic_relative_quality",
       "device": "cuda",
-      "inferenceSeconds": 0.019202600000426173,
+      "inferenceSeconds": 0.021416299990960397,
       "isStub": false
     },
     "estimatedGas": 154132,
@@ -61,7 +61,7 @@
     "transactionHash": "0x24517fe6fac6628d4187e54c9c294e78297553db775e303f8a4cd52c28be838c",
     "blockNumber": 22,
     "gasUsed": 154132,
-    "totalSeconds": 0.10355410000192933
+    "totalSeconds": 0.10394240000459831
   },
   "imageIntegrityPassed": true,
   "dryRunPassed": true,
