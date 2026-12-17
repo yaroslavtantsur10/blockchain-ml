@@ -1,0 +1,14 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "registry": "0x31Aad3417e26CfD8ebD5E81149d7c7B4eE6cC822",
+  "admin": "0xBfb6670c40740e2bb04589E4D1C40feF634d12B4",
+  "modelId": "2",
+  "modelHash": "0x649e8c56a2e9380c16e884b50025f33d3d079831d76dd8d36af04213ab392661",
+  "version": "1.0.0",
+  "isStub": false,
+  "transactionHash": "0x73639ba94045fd21d09cbba63d9ff1237b96d161dc00762dde6bbd3932f25b89",
+  "blockNumber": 12356438,
+  "gasUsed": "367182",
+  "verified": true
+}
