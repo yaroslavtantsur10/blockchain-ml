@@ -1,0 +1,472 @@
+[
+  {
+    "scenario": 1,
+    "imageHash": "0xa4dbd8a5a02d063f0b8a3107cac57aec362163e437a3a9c17e3cfea52bc1e8fb",
+    "requestId": 1,
+    "decisionId": 1,
+    "tokenId": 1,
+    "listingId": 1,
+    "prediction": {
+      "imageHash": "0xa4dbd8a5a02d063f0b8a3107cac57aec362163e437a3a9c17e3cfea52bc1e8fb",
+      "modelHash": "0x649e8c56a2e9380c16e884b50025f33d3d079831d76dd8d36af04213ab392661",
+      "modelVersion": "1.0.0",
+      "category": "buildings",
+      "tags": [
+        "architecture",
+        "urban"
+      ],
+      "tagsMask": 9217,
+      "quality": 82,
+      "qualityRaw": 82.41996462215639,
+      "confidence": 5517,
+      "confidencePercent": 55.17,
+      "categoryProbabilities": {
+        "buildings": 0.5516698360443115,
+        "forest": 0.0002495804219506681,
+        "glacier": 0.02977374754846096,
+        "mountain": 0.10185063630342484,
+        "sea": 0.3112371861934662,
+        "street": 0.005218965001404285
+      },
+      "tagProbabilities": {
+        "water": 0.07287614792585373,
+        "vegetation": 0.03989473730325699,
+        "snow_ice": 0.016304083168506622,
+        "sky": 0.315899521112442,
+        "architecture": 0.7645833492279053,
+        "road": 0.04733259975910187,
+        "rocks": 0.012548506259918213,
+        "urban": 0.6888884902000427
+      },
+      "qualityFactors": {
+        "brightness": 0.5637058615684509,
+        "contrast": 0.29847586154937744,
+        "sharpness": 0.05497442185878754,
+        "edge_density": 0.289794921875,
+        "dark_fraction": 0.02099609375,
+        "bright_fraction": 0.21466064453125
+      },
+      "qualityTarget": "synthetic_relative_quality",
+      "device": "cuda",
+      "inferenceSeconds": 1.4980732999974862,
+      "isStub": false
+    },
+    "transactions": {
+      "request": {
+        "seconds": 0.028700599999865517,
+        "hash": "0x2d655cf24c6c6e42868945baad909701f3658f27bd1f5b853df4766357490aac",
+        "gas": 77696,
+        "block": 1180
+      },
+      "decision": {
+        "hash": "0x46b9878a3b6e1955d25baec6ebd995a04583cce64ed9626f7047552f1544a9bc",
+        "gas": 154132,
+        "block": 1181,
+        "seconds": 0.03501229999528732
+      },
+      "mint": {
+        "seconds": 0.02218680000078166,
+        "hash": "0x79b9e1177db7c229329978534ceae7f1185c26a04eb683944602c1b8ef06dd8e",
+        "gas": 275345,
+        "block": 1182
+      },
+      "approve": {
+        "seconds": 0.016974099999060854,
+        "hash": "0x54284f6a2f63a82ac80649844ab92f4636a2e89037793c316e9eb1338cdfc5bf",
+        "gas": 48635,
+        "block": 1183
+      },
+      "listing": {
+        "seconds": 0.017336999997496605,
+        "hash": "0xaa6459fb64cacc9abbc449b11ebfd6c9e54690f023a1818913dc5197a8a243a2",
+        "gas": 161707,
+        "block": 1184
+      },
+      "buy": {
+        "hash": "0x00b27d1bb869eb9e5fd3cf280240d3d3e803271cd1c366d8780c7670846a6e88",
+        "gas": 121051,
+        "block": 1185,
+        "seconds": 0.020007499995699618
+      }
+    },
+    "ownerVerified": true,
+    "revenueVerified": true,
+    "integrityVerified": true
+  },
+  {
+    "scenario": 2,
+    "imageHash": "0x3963a89f58bff9877e705bd0ab1480ebd20834bd76e1633b3a5f1131e35e8be0",
+    "requestId": 2,
+    "decisionId": 2,
+    "tokenId": 2,
+    "listingId": 2,
+    "prediction": {
+      "imageHash": "0x3963a89f58bff9877e705bd0ab1480ebd20834bd76e1633b3a5f1131e35e8be0",
+      "modelHash": "0x649e8c56a2e9380c16e884b50025f33d3d079831d76dd8d36af04213ab392661",
+      "modelVersion": "1.0.0",
+      "category": "forest",
+      "tags": [
+        "vegetation",
+        "road"
+      ],
+      "tagsMask": 2178,
+      "quality": 70,
+      "qualityRaw": 70.23131114967276,
+      "confidence": 9904,
+      "confidencePercent": 99.04,
+      "categoryProbabilities": {
+        "buildings": 2.2328571503749117e-05,
+        "forest": 0.990390419960022,
+        "glacier": 0.0029851747676730156,
+        "mountain": 1.037032143358374e-05,
+        "sea": 0.002871081465855241,
+        "street": 0.0037205666303634644
+      },
+      "tagProbabilities": {
+        "water": 0.052026260644197464,
+        "vegetation": 0.914070725440979,
+        "snow_ice": 0.0005751042626798153,
+        "sky": 0.0066439444199204445,
+        "architecture": 0.09562430530786514,
+        "road": 0.6742956638336182,
+        "rocks": 0.03973689675331116,
+        "urban": 0.36868926882743835
+      },
+      "qualityFactors": {
+        "brightness": 0.3997347950935364,
+        "contrast": 0.12547609210014343,
+        "sharpness": 0.01778537407517433,
+        "edge_density": 0.0850830078125,
+        "dark_fraction": 0.0068359375,
+        "bright_fraction": 0.00091552734375
+      },
+      "qualityTarget": "synthetic_relative_quality",
+      "device": "cuda",
+      "inferenceSeconds": 0.025521700001263525,
+      "isStub": false
+    },
+    "transactions": {
+      "request": {
+        "seconds": 0.020917900001222733,
+        "hash": "0x64b976ce8fb11ecac63d9bbf28a01e4e1d40cf2a00fa638e9cc83739362990df",
+        "gas": 77696,
+        "block": 1186
+      },
+      "decision": {
+        "hash": "0x194b8fd2487cd4f34e6476c03f5b928c7e9aed6953843b29f350c4d23d82d811",
+        "gas": 154132,
+        "block": 1187,
+        "seconds": 0.020191699994029477
+      },
+      "mint": {
+        "seconds": 0.02148480000323616,
+        "hash": "0xa8be3ccf5a4f1b97e88b1902655600cb284700e8531a38d41801eedadf159986",
+        "gas": 275345,
+        "block": 1188
+      },
+      "approve": {
+        "seconds": 0.01854979999916395,
+        "hash": "0x0f374b4f756af7bb1f47007a0249836b3affe0a1ec19b18b2e907ad759f8b02c",
+        "gas": 48635,
+        "block": 1189
+      },
+      "listing": {
+        "seconds": 0.044006399999489076,
+        "hash": "0x638f9afeaff009e61dc1218b0b30c387129dae31d4c930feec9f87c209990db7",
+        "gas": 161707,
+        "block": 1190
+      },
+      "buy": {
+        "hash": "0x1735aedcbadba301277f998244f3c8e86f9285eee27221f7cd5a7c3e31491c45",
+        "gas": 69751,
+        "block": 1191,
+        "seconds": 0.02716340000188211
+      }
+    },
+    "ownerVerified": true,
+    "revenueVerified": true,
+    "integrityVerified": true
+  },
+  {
+    "scenario": 3,
+    "imageHash": "0xb14b1ec5abc07cf62672d8203711b7a8b10825e2594cea9e1f62e4382ea96073",
+    "requestId": 3,
+    "decisionId": 3,
+    "tokenId": 3,
+    "listingId": 3,
+    "prediction": {
+      "imageHash": "0xb14b1ec5abc07cf62672d8203711b7a8b10825e2594cea9e1f62e4382ea96073",
+      "modelHash": "0x649e8c56a2e9380c16e884b50025f33d3d079831d76dd8d36af04213ab392661",
+      "modelVersion": "1.0.0",
+      "category": "glacier",
+      "tags": [
+        "water",
+        "snow_ice"
+      ],
+      "tagsMask": 324,
+      "quality": 82,
+      "qualityRaw": 82.24672942598016,
+      "confidence": 9979,
+      "confidencePercent": 99.79,
+      "categoryProbabilities": {
+        "buildings": 6.377283625624841e-07,
+        "forest": 5.013728809899476e-07,
+        "glacier": 0.9979410767555237,
+        "mountain": 6.85153718222864e-05,
+        "sea": 0.001989007228985429,
+        "street": 2.0084934249098296e-07
+      },
+      "tagProbabilities": {
+        "water": 0.9334172010421753,
+        "vegetation": 0.022840287536382675,
+        "snow_ice": 0.7154862284660339,
+        "sky": 0.07667014747858047,
+        "architecture": 0.0026905073318630457,
+        "road": 0.011176571249961853,
+        "rocks": 0.2560402750968933,
+        "urban": 0.0038671931251883507
+      },
+      "qualityFactors": {
+        "brightness": 0.5390232801437378,
+        "contrast": 0.23497845232486725,
+        "sharpness": 0.021097518503665924,
+        "edge_density": 0.11700439453125,
+        "dark_fraction": 0.06756591796875,
+        "bright_fraction": 0.0020751953125
+      },
+      "qualityTarget": "synthetic_relative_quality",
+      "device": "cuda",
+      "inferenceSeconds": 0.02020720000291476,
+      "isStub": false
+    },
+    "transactions": {
+      "request": {
+        "seconds": 0.017145599995274097,
+        "hash": "0x39777586eb202da025e98e05f7e49ce332a7e38d74e496621cff6116e16ecb98",
+        "gas": 77696,
+        "block": 1192
+      },
+      "decision": {
+        "hash": "0xcf1aa42bb14869ac5e0954d5de1df5b0c06c71ee06adc3ad39b202e59052f120",
+        "gas": 154132,
+        "block": 1193,
+        "seconds": 0.017317499994533136
+      },
+      "mint": {
+        "seconds": 0.01941219999571331,
+        "hash": "0xc4bec98859b02ccf915129c7eb55eae0339002fe4b97ab75d795179a5ec8715d",
+        "gas": 275345,
+        "block": 1194
+      },
+      "approve": {
+        "seconds": 0.016697999999450985,
+        "hash": "0x251b6411aeb1b397556a028785ae1914edf88a70f35e6816162332eaa7dde56f",
+        "gas": 48635,
+        "block": 1195
+      },
+      "listing": {
+        "seconds": 0.017994100002397317,
+        "hash": "0x884a2a8b95e61fda951009d1fe5dac97383c1137224931a4d84ec276d39e9de8",
+        "gas": 161707,
+        "block": 1196
+      },
+      "buy": {
+        "hash": "0xbc6fd26903bd5dc9f8819780a65a486b2dcc2b8d243e5cb0a559189ecec43e31",
+        "gas": 69751,
+        "block": 1197,
+        "seconds": 0.017455699999118224
+      }
+    },
+    "ownerVerified": true,
+    "revenueVerified": true,
+    "integrityVerified": true
+  },
+  {
+    "scenario": 4,
+    "imageHash": "0x385c0d8068248a3deaa6dc8ec6298a424d1826182a8cc89cd4da0d19570c4d18",
+    "requestId": 4,
+    "decisionId": 4,
+    "tokenId": 4,
+    "listingId": 4,
+    "prediction": {
+      "imageHash": "0x385c0d8068248a3deaa6dc8ec6298a424d1826182a8cc89cd4da0d19570c4d18",
+      "modelHash": "0x649e8c56a2e9380c16e884b50025f33d3d079831d76dd8d36af04213ab392661",
+      "modelVersion": "1.0.0",
+      "category": "mountain",
+      "tags": [
+        "water",
+        "sky"
+      ],
+      "tagsMask": 584,
+      "quality": 78,
+      "qualityRaw": 77.76944778066704,
+      "confidence": 8037,
+      "confidencePercent": 80.37,
+      "categoryProbabilities": {
+        "buildings": 3.0498749765683897e-05,
+        "forest": 0.006596529856324196,
+        "glacier": 0.09643714129924774,
+        "mountain": 0.8037352561950684,
+        "sea": 0.0930163562297821,
+        "street": 0.00018424756126478314
+      },
+      "tagProbabilities": {
+        "water": 0.7299167513847351,
+        "vegetation": 0.18223097920417786,
+        "snow_ice": 0.0009928098879754543,
+        "sky": 0.842047929763794,
+        "architecture": 0.028888558968901634,
+        "road": 0.06976671516895294,
+        "rocks": 0.3260510563850403,
+        "urban": 0.043081678450107574
+      },
+      "qualityFactors": {
+        "brightness": 0.4047061800956726,
+        "contrast": 0.14492101967334747,
+        "sharpness": 0.009692308492958546,
+        "edge_density": 0.072265625,
+        "dark_fraction": 0.0006103515625,
+        "bright_fraction": 0.00457763671875
+      },
+      "qualityTarget": "synthetic_relative_quality",
+      "device": "cuda",
+      "inferenceSeconds": 0.020585899997968227,
+      "isStub": false
+    },
+    "transactions": {
+      "request": {
+        "seconds": 0.01754580000124406,
+        "hash": "0x84b9352d43ec903898f4e820b68c76c2dc937822f7ef520333e1108382943d18",
+        "gas": 77696,
+        "block": 1198
+      },
+      "decision": {
+        "hash": "0x530fefbef8d6e6292700fdb610bd0dd69994edbd9abb2a8bf7d41c1f1206d2f1",
+        "gas": 154132,
+        "block": 1199,
+        "seconds": 0.021462600001541432
+      },
+      "mint": {
+        "seconds": 0.025512199994409457,
+        "hash": "0xd306da56dec8171b116736a4f2f4f09c63a0e8dcdd8ab9fbc7e8852ff96e769a",
+        "gas": 275345,
+        "block": 1200
+      },
+      "approve": {
+        "seconds": 0.019332600000780076,
+        "hash": "0xc8e05cd678c577ef910b6b4a112121f396b8d0d639ec5368dbc1b4b88e1fb6d7",
+        "gas": 48635,
+        "block": 1201
+      },
+      "listing": {
+        "seconds": 0.021881000000576023,
+        "hash": "0x1fff7f28712ca9653feeede90c84c1c9de7b6835b40f65b750046e946c6d33ab",
+        "gas": 161707,
+        "block": 1202
+      },
+      "buy": {
+        "hash": "0xe3b1a4e713fc57e4b65eb70d891e4365aa381069c77532686004f3f66fbccaa1",
+        "gas": 69751,
+        "block": 1203,
+        "seconds": 0.01811240000097314
+      }
+    },
+    "ownerVerified": true,
+    "revenueVerified": true,
+    "integrityVerified": true
+  },
+  {
+    "scenario": 5,
+    "imageHash": "0x7419a0b22802c90e28c683d4b2cc67fa8ac7001fc2ab50a5f389ad0c2c64e805",
+    "requestId": 5,
+    "decisionId": 5,
+    "tokenId": 5,
+    "listingId": 5,
+    "prediction": {
+      "imageHash": "0x7419a0b22802c90e28c683d4b2cc67fa8ac7001fc2ab50a5f389ad0c2c64e805",
+      "modelHash": "0x649e8c56a2e9380c16e884b50025f33d3d079831d76dd8d36af04213ab392661",
+      "modelVersion": "1.0.0",
+      "category": "sea",
+      "tags": [
+        "water",
+        "sky"
+      ],
+      "tagsMask": 592,
+      "quality": 66,
+      "qualityRaw": 65.78590896615698,
+      "confidence": 6034,
+      "confidencePercent": 60.34,
+      "categoryProbabilities": {
+        "buildings": 9.381603740621358e-05,
+        "forest": 0.00015298441576305777,
+        "glacier": 0.2122027426958084,
+        "mountain": 0.18404516577720642,
+        "sea": 0.6034145355224609,
+        "street": 9.078872244572267e-05
+      },
+      "tagProbabilities": {
+        "water": 0.8910028338432312,
+        "vegetation": 0.10636235028505325,
+        "snow_ice": 0.025056829676032066,
+        "sky": 0.9956647753715515,
+        "architecture": 0.0037921853363513947,
+        "road": 0.008517196401953697,
+        "rocks": 0.373826265335083,
+        "urban": 0.003912635613232851
+      },
+      "qualityFactors": {
+        "brightness": 0.4500352144241333,
+        "contrast": 0.21783006191253662,
+        "sharpness": 0.028668558225035667,
+        "edge_density": 0.20361328125,
+        "dark_fraction": 0.02996826171875,
+        "bright_fraction": 0.024169921875
+      },
+      "qualityTarget": "synthetic_relative_quality",
+      "device": "cuda",
+      "inferenceSeconds": 0.02221570000256179,
+      "isStub": false
+    },
+    "transactions": {
+      "request": {
+        "seconds": 0.018290500003786292,
+        "hash": "0x2d0098338d12150705a560b744f8a86062d4d062b9cf4c8dbee6440d6a086fab",
+        "gas": 77684,
+        "block": 1204
+      },
+      "decision": {
+        "hash": "0x1666d9e69aa299b990496bcf99ddb70897597beec88a466aa57668dd2b3a5006",
+        "gas": 154120,
+        "block": 1205,
+        "seconds": 0.020304999998188578
+      },
+      "mint": {
+        "seconds": 0.023987400003534276,
+        "hash": "0x2b5abcb167459318b259b7233d1e0e59d633ef58e109ddb417d74fa7518bac45",
+        "gas": 275333,
+        "block": 1206
+      },
+      "approve": {
+        "seconds": 0.021935500000836328,
+        "hash": "0xdbb7ba172275b0c7ded1613f0cb4c09b4e8140596634c4571e4990e02096ed5a",
+        "gas": 48635,
+        "block": 1207
+      },
+      "listing": {
+        "seconds": 0.019829299999400973,
+        "hash": "0x2352303fce003c91695246dcdd8321cf9f52cf338dedcd55c63082fe0e519837",
+        "gas": 161707,
+        "block": 1208
+      },
+      "buy": {
+        "hash": "0xd334a532434e8b14ff9b7e0e0fc7bbca5ec2d02d49f1fa8c7dba90a7a0297b2f",
+        "gas": 69751,
+        "block": 1209,
+        "seconds": 0.017797199994674884
+      }
+    },
+    "ownerVerified": true,
+    "revenueVerified": true,
+    "integrityVerified": true
+  }
+]

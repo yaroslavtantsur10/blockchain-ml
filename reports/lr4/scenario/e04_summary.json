@@ -1,0 +1,18 @@
+{
+  "network": "localhost",
+  "scenarios": 5,
+  "successful": 5,
+  "oracle_startup_seconds": 3.2950296999988495,
+  "mean_total_seconds": 0.6991781400007312,
+  "min_total_seconds": 0.3457106999994721,
+  "max_total_seconds": 1.9771732000008342,
+  "mean_ml_seconds": 0.3173207600004389,
+  "mean_decision_seconds": 0.02285781999671599,
+  "oracle_poll_interval_seconds": 5,
+  "scheduled_poll_wait_included": false,
+  "manual_actions_included": false,
+  "owner_verified": true,
+  "revenue_verified": true,
+  "integrity_verified": true,
+  "completed": true
+}
