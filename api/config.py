@@ -17,7 +17,7 @@ if NETWORK == "localhost":
     deployment = json.loads(
         (
             ROOT /
-            "reports/lr3/oracle/local_deployment.json"
+            os.getenv("PHOTOCHAIN_LOCAL_DEPLOYMENT", "reports/lr3/oracle/local_deployment.json")
         ).read_text(encoding="utf-8-sig")
     )
 
@@ -30,7 +30,7 @@ if NETWORK == "localhost":
     MODEL_ID = deployment["modelId"]
 
     DB_PATH = (
-        ROOT / "data/storage/local_photochain.sqlite3"
+        ROOT / os.getenv("PHOTOCHAIN_LOCAL_DB", "data/storage/local_photochain.sqlite3")
     )
 
     EXPLORER_URL = None

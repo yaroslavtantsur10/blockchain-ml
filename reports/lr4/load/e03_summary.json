@@ -1,0 +1,18 @@
+{
+  "network": "localhost",
+  "active_listings": 10,
+  "synthetic_fixtures": true,
+  "expected_search_results": 6,
+  "series_per_level": 5,
+  "requests_per_user": 10,
+  "total_requests": 18000,
+  "successful_requests": 7885,
+  "target_users": 50,
+  "target_p95_seconds": 1.0,
+  "actual_p95_seconds": 25.125078124999323,
+  "errors_at_50_users": 0,
+  "nfr08_passed": false,
+  "latency_scope": "successful HTTP requests",
+  "timeout_seconds": 60,
+  "completed": true
+}

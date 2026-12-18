@@ -1,0 +1,84 @@
+{
+  "chainId": 31337,
+  "rpcUrl": "http://127.0.0.1:8545",
+  "contracts": {
+    "MLRegistry": "0x4826533B4897376654Bb4d4AD88B7faFD0C98528",
+    "ImageNFT": "0x99bbA657f2BbC93c02D617f8bA121cB8Fc104Acf",
+    "Marketplace": "0x0E801D84Fa97b50751Dbf25036d067dCf18858bF"
+  },
+  "accounts": {
+    "admin": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "author": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "buyer": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+    "oracle": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+    "platform": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65"
+  },
+  "modelId": 1,
+  "modelHash": "0x649e8c56a2e9380c16e884b50025f33d3d079831d76dd8d36af04213ab392661",
+  "modelVersion": "1.0.0",
+  "syntheticFixtures": true,
+  "activeListings": 10,
+  "items": [
+    {
+      "listingId": 1,
+      "tokenId": 1,
+      "decisionId": 1,
+      "imageHash": "0x157da9467075f5ac134abbdb2b3d039451a8e0ca72b540d941a0a70d9bf7db81"
+    },
+    {
+      "listingId": 2,
+      "tokenId": 2,
+      "decisionId": 2,
+      "imageHash": "0xd68f6ffe6c9a8819b47cc74a22e21d28f94c80429a1012ccc76808f1a0076212"
+    },
+    {
+      "listingId": 3,
+      "tokenId": 3,
+      "decisionId": 3,
+      "imageHash": "0x6fe59e7f84bb3cd14f5b7b9ad4f9a0b5fe2681d47a28373edf6abd3075b0e48e"
+    },
+    {
+      "listingId": 4,
+      "tokenId": 4,
+      "decisionId": 4,
+      "imageHash": "0x1b6bbbde6925f878d1f3539aa9a03fc868fa366677ee3aa699cf5e10b1fe17d4"
+    },
+    {
+      "listingId": 5,
+      "tokenId": 5,
+      "decisionId": 5,
+      "imageHash": "0xc33edb0e79120a344a441491ba8e8aff7728933a26581e98484b55001a22dfea"
+    },
+    {
+      "listingId": 6,
+      "tokenId": 6,
+      "decisionId": 6,
+      "imageHash": "0x926492685a1783a096093f198398161904ce6f9bba34d6cc43a6522b4f8d1364"
+    },
+    {
+      "listingId": 7,
+      "tokenId": 7,
+      "decisionId": 7,
+      "imageHash": "0xa7a526c20043df0fc62c8abc6b48bbbeb364a9b7f0ed08e58adfc1321d29a9cb"
+    },
+    {
+      "listingId": 8,
+      "tokenId": 8,
+      "decisionId": 8,
+      "imageHash": "0x950076d553d91968fbaecd002f201db22bfff684f7cbb05781864e26b3195420"
+    },
+    {
+      "listingId": 9,
+      "tokenId": 9,
+      "decisionId": 9,
+      "imageHash": "0xc7060bffcce804f2d8dd5878053feffb066d14ee37da27b555122987ccb6276a"
+    },
+    {
+      "listingId": 10,
+      "tokenId": 10,
+      "decisionId": 10,
+      "imageHash": "0xf9734a4ee36b3aa9942441bcf05cf3242baacf79234e87256f20d59d4feccaab"
+    }
+  ],
+  "completed": true
+}
