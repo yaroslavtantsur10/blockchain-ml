@@ -143,3 +143,27 @@ def scenario(file: UploadFile = File(...)):
         "state": row[3],
         "serverSeconds": time.perf_counter() - started
     }
+
+@app.get("/search")
+def search(category: str):
+    with sqlite3.connect(DB) as conn:
+        rows = conn.execute("""
+            SELECT id, image_hash, category, quality, state
+            FROM e09_listings
+            WHERE category = ?
+            ORDER BY id
+        """, (category,)).fetchall()
+
+    return {
+        "total": len(rows),
+        "items": [
+            {
+                "listingId": row[0],
+                "imageHash": row[1],
+                "category": row[2],
+                "quality": row[3],
+                "state": row[4]
+            }
+            for row in rows
+        ]
+    }
