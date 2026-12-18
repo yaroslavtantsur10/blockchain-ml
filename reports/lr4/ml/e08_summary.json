@@ -1,0 +1,20 @@
+{
+  "device": "cuda",
+  "model_hash": "0x649e8c56a2e9380c16e884b50025f33d3d079831d76dd8d36af04213ab392661",
+  "load_seconds": 1.6788563000009162,
+  "warmup_calls": 3,
+  "unique_photos": 30,
+  "torch_version": "2.7.1+cu126",
+  "scope": "Warm analyze_file including local read and CUDA synchronization; no HTTP",
+  "n": 150,
+  "mean_ms": 18.365188,
+  "median_ms": 18.117849999999997,
+  "sd_ms": 1.5418285017628655,
+  "min_ms": 16.7212,
+  "max_ms": 29.4985,
+  "p95_ms": 20.40871499999999,
+  "over_2s": 0,
+  "limit_ms": 2000,
+  "nfr04_passed": true,
+  "worst_series_p95_ms": 22.897779999999994
+}
