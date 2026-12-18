@@ -1,0 +1,11 @@
+{
+  "temporary_failure_handled": true,
+  "retry_delay_passed": true,
+  "restart_recovery_passed": true,
+  "retry_success_passed": true,
+  "duplicate_processing_prevented": true,
+  "maximum_retries_passed": true,
+  "maximum_attempts": 5,
+  "simulated_errors": true,
+  "transactions_sent": 0
+}

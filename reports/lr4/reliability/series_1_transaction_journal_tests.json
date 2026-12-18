@@ -1,0 +1,11 @@
+{
+  "persistence_passed": true,
+  "restart_recovery_passed": true,
+  "duplicate_prevention_passed": true,
+  "submitted_status_passed": true,
+  "confirmed_status_passed": true,
+  "reverted_status_passed": true,
+  "tests_passed": 6,
+  "simulated_transactions": true,
+  "transactions_sent": 0
+}

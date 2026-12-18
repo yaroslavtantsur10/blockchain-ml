@@ -1,0 +1,49 @@
+{
+  "scenario": "one-byte image modification",
+  "method": "ImageStorage.verify_integrity",
+  "runs": [
+    {
+      "run": 1,
+      "changed_byte_index": 2495,
+      "original_valid": true,
+      "tampering_detected": true,
+      "restored_valid": true,
+      "passed": true
+    },
+    {
+      "run": 2,
+      "changed_byte_index": 4991,
+      "original_valid": true,
+      "tampering_detected": true,
+      "restored_valid": true,
+      "passed": true
+    },
+    {
+      "run": 3,
+      "changed_byte_index": 7487,
+      "original_valid": true,
+      "tampering_detected": true,
+      "restored_valid": true,
+      "passed": true
+    },
+    {
+      "run": 4,
+      "changed_byte_index": 9983,
+      "original_valid": true,
+      "tampering_detected": true,
+      "restored_valid": true,
+      "passed": true
+    },
+    {
+      "run": 5,
+      "changed_byte_index": 12479,
+      "original_valid": true,
+      "tampering_detected": true,
+      "restored_valid": true,
+      "passed": true
+    }
+  ],
+  "passed": 5,
+  "total": 5,
+  "all_passed": true
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "series": 1,
+    "test": "test_retry.py",
+    "exit_code": 0,
+    "log": "series_1_test_retry.py.log",
+    "reports": [
+      "series_1_retry_tests.json"
+    ]
+  },
+  {
+    "series": 1,
+    "test": "test_transaction_journal.py",
+    "exit_code": 0,
+    "log": "series_1_test_transaction_journal.py.log",
+    "reports": [
+      "series_1_transaction_journal_tests.json"
+    ]
+  },
+  {
+    "series": 1,
+    "test": "test_transaction_recovery.py",
+    "exit_code": 0,
+    "log": "series_1_test_transaction_recovery.py.log",
+    "reports": [
+      "series_1_transaction_recovery_tests.json"
+    ]
+  },
+  {
+    "series": 2,
+    "test": "test_retry.py",
+    "exit_code": 0,
+    "log": "series_2_test_retry.py.log",
+    "reports": [
+      "series_2_retry_tests.json"
+    ]
+  },
+  {
+    "series": 2,
+    "test": "test_transaction_journal.py",
+    "exit_code": 0,
+    "log": "series_2_test_transaction_journal.py.log",
+    "reports": [
+      "series_2_transaction_journal_tests.json"
+    ]
+  },
+  {
+    "series": 2,
+    "test": "test_transaction_recovery.py",
+    "exit_code": 0,
+    "log": "series_2_test_transaction_recovery.py.log",
+    "reports": [
+      "series_2_transaction_recovery_tests.json"
+    ]
+  },
+  {
+    "series": 3,
+    "test": "test_retry.py",
+    "exit_code": 0,
+    "log": "series_3_test_retry.py.log",
+    "reports": [
+      "series_3_retry_tests.json"
+    ]
+  },
+  {
+    "series": 3,
+    "test": "test_transaction_journal.py",
+    "exit_code": 0,
+    "log": "series_3_test_transaction_journal.py.log",
+    "reports": [
+      "series_3_transaction_journal_tests.json"
+    ]
+  },
+  {
+    "series": 3,
+    "test": "test_transaction_recovery.py",
+    "exit_code": 0,
+    "log": "series_3_test_transaction_recovery.py.log",
+    "reports": [
+      "series_3_transaction_recovery_tests.json"
+    ]
+  },
+  {
+    "series": 4,
+    "test": "test_retry.py",
+    "exit_code": 0,
+    "log": "series_4_test_retry.py.log",
+    "reports": [
+      "series_4_retry_tests.json"
+    ]
+  },
+  {
+    "series": 4,
+    "test": "test_transaction_journal.py",
+    "exit_code": 0,
+    "log": "series_4_test_transaction_journal.py.log",
+    "reports": [
+      "series_4_transaction_journal_tests.json"
+    ]
+  },
+  {
+    "series": 4,
+    "test": "test_transaction_recovery.py",
+    "exit_code": 0,
+    "log": "series_4_test_transaction_recovery.py.log",
+    "reports": [
+      "series_4_transaction_recovery_tests.json"
+    ]
+  },
+  {
+    "series": 5,
+    "test": "test_retry.py",
+    "exit_code": 0,
+    "log": "series_5_test_retry.py.log",
+    "reports": [
+      "series_5_retry_tests.json"
+    ]
+  },
+  {
+    "series": 5,
+    "test": "test_transaction_journal.py",
+    "exit_code": 0,
+    "log": "series_5_test_transaction_journal.py.log",
+    "reports": [
+      "series_5_transaction_journal_tests.json"
+    ]
+  },
+  {
+    "series": 5,
+    "test": "test_transaction_recovery.py",
+    "exit_code": 0,
+    "log": "series_5_test_transaction_recovery.py.log",
+    "reports": [
+      "series_5_transaction_recovery_tests.json"
+    ]
+  }
+]

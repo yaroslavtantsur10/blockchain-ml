@@ -1,0 +1,15 @@
+TEMPORARY FAILURE HANDLED
+RETRY DELAY CHECK PASSED
+RESTART RECOVERY PASSED
+RETRY SUCCESS PASSED
+DUPLICATE PROCESSING PREVENTED
+MAXIMUM RETRIES CHECK PASSED
+ALL ORACLE RETRY TESTS PASSED
+
+--- STDERR ---
+Request 1 attempt=1 status=pending error=ConnectionError
+Request 2 attempt=1 status=pending error=ConnectionError
+Request 2 attempt=2 status=pending error=ConnectionError
+Request 2 attempt=3 status=pending error=ConnectionError
+Request 2 attempt=4 status=pending error=ConnectionError
+Request 2 attempt=5 status=failed error=ConnectionError

@@ -1,0 +1,15 @@
+{
+  "tests": {
+    "already_confirmed": true,
+    "pending_transaction": true,
+    "restart_before_broadcast": true,
+    "connection_loss_after_broadcast": true,
+    "reverted_transaction": true,
+    "corrupted_transaction_rejected": true,
+    "missing_transaction_rejected": true
+  },
+  "tests_passed": 7,
+  "tests_total": 7,
+  "simulated_rpc": true,
+  "transactions_sent": 0
+}

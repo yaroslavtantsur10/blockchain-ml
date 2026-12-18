@@ -1,0 +1,145 @@
+No contracts to compile
+
+Running Solidity tests
+
+
+Running Mocha tests
+
+
+  ImageNFT
+    [32m✔[39m 01: initializes collection
+    [32m✔[39m 02: rejects zero administrator
+    [32m✔[39m 03: rejects zero registry address
+    [32m✔[39m 04: rejects registry without contract code
+    [32m✔[39m 05: mints NFT and emits event
+    [32m✔[39m 06: stores image hash and decision identifier
+    [32m✔[39m 07: stores metadata URI
+    [32m✔[39m 08: rejects duplicate image minting
+    [32m✔[39m 09: rejects unknown ML decision
+    [32m✔[39m 10: rejects mismatched image hash
+    [32m✔[39m 11: rejects zero image hash
+    [32m✔[39m 12: rejects another author's decision
+    [32m✔[39m 13: rejects empty metadata URI
+    [32m✔[39m 14: rejects oversized metadata URI
+    [32m✔[39m 15: rejects hash lookup for unknown token
+    [32m✔[39m 16: transfers NFT and preserves metadata
+    [32m✔[39m 17: rejects unauthorized transfer
+    [32m✔[39m 18: supports approved transfer
+    [32m✔[39m 19: blocks minting during pause
+    [32m✔[39m 20: restores minting after unpause
+    [32m✔[39m 21: rejects unauthorized pause
+    [32m✔[39m 22: rejects unauthorized unpause
+    [32m✔[39m 23: allows existing NFT transfers during pause
+    [32m✔[39m 24: supports ERC721 and access control interfaces
+
+  Marketplace security
+    [32m✔[39m 01: preserves balance when ETH transfer fails
+    [32m✔[39m 02: blocks reentrancy without losing funds
+
+  Marketplace
+    [32m✔[39m 01: initializes marketplace
+    [32m✔[39m 02: rejects zero administrator
+    [32m✔[39m 03: rejects zero NFT address
+    [32m✔[39m 04: rejects zero platform address
+    [32m✔[39m 05: rejects NFT address without code
+    [32m✔[39m 06: creates listing and escrows NFT
+    [32m✔[39m 07: rejects zero price
+    [32m✔[39m 08: rejects expired deadline
+    [32m✔[39m 09: rejects listing by non-owner
+    [32m✔[39m 10: rejects duplicate active listing
+    [32m✔[39m 11: rejects listing without NFT approval
+    [32m✔[39m 12: completes sale and emits event
+    [32m✔[39m 13: distributes proceeds in 95/5 ratio
+    [32m✔[39m 14: rejects purchase of unknown listing
+    [32m✔[39m 15: rejects repeated purchase
+    [32m✔[39m 16: rejects insufficient payment
+    [32m✔[39m 17: rejects excessive payment
+    [32m✔[39m 18: rejects self-purchase
+    [32m✔[39m 19: rejects purchase at expiration boundary
+    [32m✔[39m 20: cancels listing and returns NFT
+    [32m✔[39m 21: rejects cancellation by outsider
+    [32m✔[39m 22: rejects repeated cancellation
+    [32m✔[39m 23: rejects cancellation after expiration
+    [32m✔[39m 24: rejects premature expiration
+    [32m✔[39m 25: expires listing and returns NFT
+    [32m✔[39m 26: rejects repeated expiration
+    [32m✔[39m 27: rejects purchase of cancelled listing
+    [32m✔[39m 28: allows relisting after cancellation
+    [32m✔[39m 29: withdraws seller proceeds
+    [32m✔[39m 30: withdraws platform commission
+    [32m✔[39m 31: rejects withdrawal without funds
+    [32m✔[39m 32: rejects repeated withdrawal
+    [32m✔[39m 33: updates platform fee
+    [32m✔[39m 34: rejects fee above maximum
+    [32m✔[39m 35: rejects unauthorized fee update
+    [32m✔[39m 36: preserves fee snapshot after update
+    [32m✔[39m 37: supports zero commission
+    [32m✔[39m 38: rounds commission down without losing funds
+    [32m✔[39m 39: blocks new listings during pause
+    [32m✔[39m 40: blocks purchases during pause
+    [32m✔[39m 41: allows cancellation during pause
+    [32m✔[39m 42: allows expiration during pause
+    [32m✔[39m 43: allows withdrawal during pause
+    [32m✔[39m 44: restores marketplace after unpause
+    [32m✔[39m 45: rejects unauthorized pause and unpause
+    [32m✔[39m 46: completes full PhotoChain lifecycle
+
+  MLRegistry
+    [32m✔[39m 01: assigns administrator and oracle roles
+    [32m✔[39m 02: rejects zero administrator
+    [32m✔[39m 03: rejects zero oracle
+    [32m✔[39m 04: registers model and emits event
+    [32m✔[39m 05: rejects unauthorized model registration
+    [32m✔[39m 06: rejects zero model hash
+    [32m✔[39m 07: rejects empty model version
+    [32m✔[39m 08: rejects oversized model version
+    [32m✔[39m 09: rejects duplicate model hash
+    [32m✔[39m 10: creates analysis request and emits event
+    [32m✔[39m 11: rejects zero image hash
+    [32m✔[39m 12: stores complete oracle decision
+    [32m✔[39m 13: rejects unauthorized oracle submission
+    [32m✔[39m 14: rejects unknown request
+    [32m✔[39m 15: rejects duplicate decision
+    [32m✔[39m 16: rejects mismatched image hash
+    [32m✔[39m 17: rejects unknown model
+    [32m✔[39m 18: rejects invalid quality
+    [32m✔[39m 19: rejects invalid confidence
+    [32m✔[39m 20: rejects missing main category
+    [32m✔[39m 21: rejects multiple main categories
+    [32m✔[39m 22: rejects unsupported tag bits
+    [32m✔[39m 23: accepts boundary quality and confidence
+    [32m✔[39m 24: rejects unknown decision
+    [32m✔[39m 25: rotates oracle and revokes old access
+    [32m✔[39m 26: rejects unauthorized oracle rotation
+    [32m✔[39m 27: rejects zero replacement oracle
+    [32m✔[39m 28: prevents direct oracle role grant
+    [32m✔[39m 29: prevents direct oracle role revocation
+    [32m✔[39m 30: prevents direct oracle role renunciation
+    [32m✔[39m 31: supports ordinary role management
+    [32m✔[39m 32: blocks operations while paused and restores them
+    [32m✔[39m 33: rejects unauthorized pause and unpause
+
+  PhotoChain pauser roles
+    MLRegistry
+      [32m✔[39m assigns initial pauser role
+      [32m✔[39m allows delegated pauser to pause and unpause
+      [32m✔[39m rejects unauthorized role grant
+      [32m✔[39m rejects pauser after role revocation
+    ImageNFT
+      [32m✔[39m assigns initial pauser role
+      [32m✔[39m allows delegated pauser to pause and unpause
+      [32m✔[39m rejects unauthorized role grant
+      [32m✔[39m rejects pauser after role revocation
+    Marketplace
+      [32m✔[39m assigns initial pauser role
+      [32m✔[39m allows delegated pauser to pause and unpause
+      [32m✔[39m rejects unauthorized role grant
+      [32m✔[39m rejects pauser after role revocation
+
+
+  117 passing (2s)
+
+
+117 passing (117 mocha)
+
+WARNING: hre.network.connect() is deprecated and will be removed in a future version. Use hre.network.create() or hre.network.getOrCreate() instead.
