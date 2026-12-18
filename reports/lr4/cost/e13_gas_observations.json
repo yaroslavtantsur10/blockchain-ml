@@ -1,0 +1,112 @@
+[
+  {
+    "run": 1,
+    "network": "ethereum",
+    "chainId": 1,
+    "observedAtUtc": "2026-12-18T15:55:47.222Z",
+    "blockNumber": 26658265,
+    "blockTimestamp": 1797609335,
+    "gasPriceWei": "367881122",
+    "gasPriceGwei": "0.367881122",
+    "source": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "run": 1,
+    "network": "base",
+    "chainId": 8453,
+    "observedAtUtc": "2026-12-18T15:55:47.499Z",
+    "blockNumber": 72094858,
+    "blockTimestamp": 1797609347,
+    "gasPriceWei": "6000000",
+    "gasPriceGwei": "0.006",
+    "source": "https://mainnet.base.org"
+  },
+  {
+    "run": 2,
+    "network": "ethereum",
+    "chainId": 1,
+    "observedAtUtc": "2026-12-18T15:56:17.693Z",
+    "blockNumber": 26658268,
+    "blockTimestamp": 1797609371,
+    "gasPriceWei": "370670958",
+    "gasPriceGwei": "0.370670958",
+    "source": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "run": 2,
+    "network": "base",
+    "chainId": 8453,
+    "observedAtUtc": "2026-12-18T15:56:17.987Z",
+    "blockNumber": 72095010,
+    "blockTimestamp": 1797609377,
+    "gasPriceWei": "6007499",
+    "gasPriceGwei": "0.006007499",
+    "source": "https://mainnet.base.org"
+  },
+  {
+    "run": 3,
+    "network": "ethereum",
+    "chainId": 1,
+    "observedAtUtc": "2026-12-18T15:56:48.175Z",
+    "blockNumber": 26658270,
+    "blockTimestamp": 1797609395,
+    "gasPriceWei": "363299674",
+    "gasPriceGwei": "0.363299674",
+    "source": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "run": 3,
+    "network": "base",
+    "chainId": 8453,
+    "observedAtUtc": "2026-12-18T15:56:48.444Z",
+    "blockNumber": 72095163,
+    "blockTimestamp": 1797609408,
+    "gasPriceWei": "6017430",
+    "gasPriceGwei": "0.00601743",
+    "source": "https://mainnet.base.org"
+  },
+  {
+    "run": 4,
+    "network": "ethereum",
+    "chainId": 1,
+    "observedAtUtc": "2026-12-18T15:57:18.676Z",
+    "blockNumber": 26658273,
+    "blockTimestamp": 1797609431,
+    "gasPriceWei": "380441071",
+    "gasPriceGwei": "0.380441071",
+    "source": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "run": 4,
+    "network": "base",
+    "chainId": 8453,
+    "observedAtUtc": "2026-12-18T15:57:18.959Z",
+    "blockNumber": 72095315,
+    "blockTimestamp": 1797609438,
+    "gasPriceWei": "6137755",
+    "gasPriceGwei": "0.006137755",
+    "source": "https://mainnet.base.org"
+  },
+  {
+    "run": 5,
+    "network": "ethereum",
+    "chainId": 1,
+    "observedAtUtc": "2026-12-18T15:57:49.136Z",
+    "blockNumber": 26658275,
+    "blockTimestamp": 1797609455,
+    "gasPriceWei": "393336950",
+    "gasPriceGwei": "0.39333695",
+    "source": "https://ethereum-rpc.publicnode.com"
+  },
+  {
+    "run": 5,
+    "network": "base",
+    "chainId": 8453,
+    "observedAtUtc": "2026-12-18T15:57:49.402Z",
+    "blockNumber": 72095468,
+    "blockTimestamp": 1797609469,
+    "gasPriceWei": "6680173",
+    "gasPriceGwei": "0.006680173",
+    "source": "https://mainnet.base.org"
+  }
+]

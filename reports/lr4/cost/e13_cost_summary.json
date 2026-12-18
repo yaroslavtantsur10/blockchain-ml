@@ -1,0 +1,20 @@
+{
+  "scope": "Six E04 operations through purchase; excludes withdrawals and deployment",
+  "scenarios_per_day": 1000,
+  "days_per_month": 30,
+  "scenarios_per_month": 30000,
+  "hardhat_mean_gas": "797518.8",
+  "ethereum_mean_observed_gas_price_wei": "375125955",
+  "ethereum_eth_per_scenario": "0.000299170001480454",
+  "ethereum_eth_per_month": "8.975100044413620000",
+  "base_eth_per_scenario_estimate": "0.0000048287992279068",
+  "base_eth_per_month_estimate": "0.1448639768372040000",
+  "base_snapshot_block": 72098464,
+  "limitations": [
+    "Gas measured on local Hardhat, not on Mainnet or Base",
+    "Ethereum and Base fee observations were collected at different times",
+    "Base L1 fee estimated from unsigned sample transactions",
+    "Five short-term observations do not represent a monthly average",
+    "No hosting, storage or oracle infrastructure costs included"
+  ]
+}

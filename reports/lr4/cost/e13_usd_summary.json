@@ -1,0 +1,17 @@
+{
+  "eth_usd": "1484.74",
+  "price_source": "https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd&include_last_updated_at=true",
+  "price_updated_utc": "2026-12-18T16:07:57+00:00",
+  "scenarios_per_month": 30000,
+  "ethereum_usd_per_scenario": "0.44418966799808927196",
+  "ethereum_usd_per_month": "13325.69003994267815880000",
+  "base_usd_per_scenario_estimate": "0.007169511365642342232",
+  "base_usd_per_month_estimate": "215.085340969270266960000",
+  "limitations": [
+    "Gas measured on local Hardhat, not on Mainnet or Base",
+    "Ethereum and Base fee observations were collected at different times",
+    "Base L1 fee estimated from unsigned sample transactions",
+    "Five short-term observations do not represent a monthly average",
+    "No hosting, storage or oracle infrastructure costs included"
+  ]
+}
