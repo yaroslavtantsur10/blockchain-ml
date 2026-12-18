@@ -1,0 +1,29 @@
+{
+  "requestId": 6,
+  "requestTransactionHash": "0x52056b7b3a5933391cdece67d49777b185c656952421f1eefd798e9ec1a50685",
+  "waitSeconds": 6,
+  "before": {
+    "requestId": 6,
+    "author": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "imageHash": "0x96cec93dc101ccdf7f877bcbc0375a70ac9cf7ca22af11137637bcdf90ee8cdd",
+    "decisionId": 0,
+    "status": "pending"
+  },
+  "afterWait": {
+    "requestId": 6,
+    "author": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "imageHash": "0x96cec93dc101ccdf7f877bcbc0375a70ac9cf7ca22af11137637bcdf90ee8cdd",
+    "decisionId": 0,
+    "status": "pending"
+  },
+  "afterRecovery": {
+    "requestId": 6,
+    "author": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "imageHash": "0x96cec93dc101ccdf7f877bcbc0375a70ac9cf7ca22af11137637bcdf90ee8cdd",
+    "decisionId": 6,
+    "status": "confirmed"
+  },
+  "isolatedQueue": true,
+  "network": "hardhat",
+  "completed": true
+}

@@ -1,0 +1,34 @@
+{
+  "scenario": "database path is a directory",
+  "note": "Tests failure to open SQLite, not a disk failure during a write",
+  "baseline_before_valid": true,
+  "failure_responses": [
+    {
+      "run": 1,
+      "status": 500,
+      "body": "Internal Server Error"
+    },
+    {
+      "run": 2,
+      "status": 500,
+      "body": "Internal Server Error"
+    },
+    {
+      "run": 3,
+      "status": 500,
+      "body": "Internal Server Error"
+    },
+    {
+      "run": 4,
+      "status": 500,
+      "body": "Internal Server Error"
+    },
+    {
+      "run": 5,
+      "status": 500,
+      "body": "Internal Server Error"
+    }
+  ],
+  "baseline_after_valid": true,
+  "faulty_api_returned_http_500": true
+}
