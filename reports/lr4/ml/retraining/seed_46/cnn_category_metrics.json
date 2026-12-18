@@ -1,0 +1,23 @@
+{
+  "model": "cnn_category",
+  "training_samples": 11204,
+  "validation_samples": 2802,
+  "epochs": 10,
+  "best_epoch": 7,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "random_state": 46,
+  "device": "cuda",
+  "parameters": 155782,
+  "training_seconds": 419.9292268999852,
+  "prediction_seconds": 0.8043732999358326,
+  "prediction_ms_per_image": 0.28707112774298094,
+  "model_size_bytes": 633267,
+  "serialization_check_passed": true,
+  "evaluation_split": "validation",
+  "test_evaluated": false,
+  "accuracy": 0.8265524625267666,
+  "macro_f1": 0.8262866729888416,
+  "balanced_accuracy": 0.827953561383245,
+  "peak_allocated_vram_mb": 195.91064453125
+}
