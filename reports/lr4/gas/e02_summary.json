@@ -1,0 +1,23 @@
+{
+  "network": "hardhat",
+  "measurements": 50,
+  "series": 5,
+  "record_counts": [
+    0,
+    10,
+    50,
+    100,
+    200
+  ],
+  "uri_lengths": [
+    32,
+    64,
+    128,
+    256,
+    512
+  ],
+  "record_gas_variation_percent": 0.015444905961115906,
+  "uri_gas_ratio_512_to_32": 2.6402718092326123,
+  "uri_gas_per_additional_byte": 709.4713709677421,
+  "synthetic_decisions": true
+}

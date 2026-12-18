@@ -1,0 +1,11 @@
+{
+  "operation": "requestAnalysis",
+  "repeats_per_network": 5,
+  "confirmed_transactions": 10,
+  "success_rate": 1.0,
+  "sepolia_to_local_mean_ratio": 117.42169029677893,
+  "sepolia_p95_seconds": 12.29172878,
+  "nfr05_limit_seconds": 60,
+  "nfr05_passed": true,
+  "confirmations": 1
+}
