@@ -1,0 +1,3 @@
+system,series,requests,errors,mean_successful_rps,min_successful_rps,max_successful_rps
+centralized,5,500,0,195.87619960547687,78.8448783780439,283.8828358767969
+photochain_hardhat,5,500,0,4.132820668824187,4.022112043613599,4.203861929047308
